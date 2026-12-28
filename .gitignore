@@ -1,0 +1,8 @@
+.venv/
+data/
+builds/
+cache/
+logs/
+__pycache__/
+*.pyc
+settings.json

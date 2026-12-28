@@ -1,0 +1,13 @@
+{
+ "name": "OpenTown for Teardown",
+ "short": "OpenTown",
+ "file": "OpenTown",
+ "tagline": "real places as maps",
+ "version": "0.1.0",
+ "stage": "early access",
+ "by": "Meta",
+ "home": "https://github.com/metasprojects",
+ "report": "https://github.com/metasprojects/OpenTown/issues",
+ "licence": "MIT",
+ "maps": {"seattle": "", "lisbon": ""}
+}

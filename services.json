@@ -1,0 +1,5 @@
+{
+ "tiles": "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+ "search": "https://nominatim.openstreetmap.org/search",
+ "overpass": ["https://overpass.private.coffee/api/interpreter", "https://ovp.dresel.systems/{region}/interpreter"]
+}

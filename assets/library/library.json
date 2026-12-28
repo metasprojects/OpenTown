@@ -1,0 +1,5167 @@
+{
+ "packs": {
+  "kenney/car-kit": {
+   "author": "Kenney (kenney.nl)",
+   "url": "https://kenney.nl/assets/car-kit",
+   "license": "CC0 1.0"
+  },
+  "kenney/city-kit-roads": {
+   "author": "Kenney (kenney.nl)",
+   "url": "https://kenney.nl/assets/city-kit-roads",
+   "license": "CC0 1.0"
+  },
+  "kenney/city-kit-industrial": {
+   "author": "Kenney (kenney.nl)",
+   "url": "https://kenney.nl/assets/city-kit-industrial",
+   "license": "CC0 1.0"
+  },
+  "kenney/city-kit-commercial": {
+   "author": "Kenney (kenney.nl)",
+   "url": "https://kenney.nl/assets/city-kit-commercial",
+   "license": "CC0 1.0"
+  },
+  "kenney/retro-urban-kit": {
+   "author": "Kenney (kenney.nl)",
+   "url": "https://kenney.nl/assets/retro-urban-kit",
+   "license": "CC0 1.0"
+  },
+  "kenney/survival-kit": {
+   "author": "Kenney (kenney.nl)",
+   "url": "https://kenney.nl/assets/survival-kit",
+   "license": "CC0 1.0"
+  },
+  "kenney/nature-kit": {
+   "author": "Kenney (kenney.nl)",
+   "url": "https://kenney.nl/assets/nature-kit",
+   "license": "CC0 1.0"
+  },
+  "kenney/furniture-kit": {
+   "author": "Kenney (kenney.nl)",
+   "url": "https://kenney.nl/assets/furniture-kit",
+   "license": "CC0 1.0"
+  },
+  "quaternius/downtown": {
+   "author": "Quaternius (quaternius.com)",
+   "url": "https://quaternius.itch.io/downtown-city-megakit",
+   "license": "CC0 1.0"
+  },
+  "quaternius/street": {
+   "author": "Quaternius (quaternius.com)",
+   "license": "CC0 1.0",
+   "url": "https://opengameart.org/content/lowpoly-modular-street-pack"
+  },
+  "quaternius/transport": {
+   "author": "Quaternius (quaternius.com)",
+   "license": "CC0 1.0",
+   "url": "https://opengameart.org/content/lowpoly-public-transport"
+  },
+  "quaternius/cars": {
+   "author": "Quaternius (quaternius.com)",
+   "license": "CC0 1.0",
+   "url": "https://opengameart.org/content/lowpoly-cars"
+  },
+  "quaternius/interior": {
+   "author": "Quaternius (quaternius.com)",
+   "license": "CC0 1.0",
+   "url": "https://opengameart.org/content/lowpoly-house-interior-pack"
+  }
+ },
+ "items": [
+  {
+   "file": "street_light/kenney_retro-urban-kit__detail-light-single.vox",
+   "category": "street_light",
+   "tags": [],
+   "size_m": [
+    0.54,
+    1.65,
+    6.0
+   ],
+   "voxels": 1440,
+   "pack": "kenney/retro-urban-kit",
+   "source": "detail-light-single.glb",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "street_light/kenney_retro-urban-kit__detail-light-double.vox",
+   "category": "street_light",
+   "tags": [],
+   "size_m": [
+    0.54,
+    2.76,
+    6.0
+   ],
+   "voxels": 1607,
+   "pack": "kenney/retro-urban-kit",
+   "source": "detail-light-double.glb",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "street_light/kenney_city-kit-roads__light-curved.vox",
+   "category": "street_light",
+   "tags": [],
+   "size_m": [
+    0.56,
+    2.5,
+    7.5
+   ],
+   "voxels": 1812,
+   "pack": "kenney/city-kit-roads",
+   "source": "light-curved.glb",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "street_light/kenney_city-kit-roads__light-square.vox",
+   "category": "street_light",
+   "tags": [],
+   "size_m": [
+    0.62,
+    2.97,
+    7.5
+   ],
+   "voxels": 2248,
+   "pack": "kenney/city-kit-roads",
+   "source": "light-square.glb",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "bench/kenney_retro-urban-kit__detail-bench.vox",
+   "category": "bench",
+   "tags": [],
+   "size_m": [
+    1.8,
+    0.96,
+    1.22
+   ],
+   "voxels": 680,
+   "pack": "kenney/retro-urban-kit",
+   "source": "detail-bench.glb",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "dumpster/kenney_retro-urban-kit__detail-dumpster-closed.vox",
+   "category": "dumpster",
+   "tags": [],
+   "size_m": [
+    2.0,
+    1.51,
+    1.82
+   ],
+   "voxels": 4740,
+   "pack": "kenney/retro-urban-kit",
+   "source": "detail-dumpster-closed.glb",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "dumpster/kenney_retro-urban-kit__detail-dumpster-open.vox",
+   "category": "dumpster",
+   "tags": [],
+   "size_m": [
+    2.0,
+    1.62,
+    1.83
+   ],
+   "voxels": 5130,
+   "pack": "kenney/retro-urban-kit",
+   "source": "detail-dumpster-open.glb",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "dumpster/kenney_city-kit-roads__dumpster.vox",
+   "category": "dumpster",
+   "tags": [],
+   "size_m": [
+    1.49,
+    2.0,
+    1.13
+   ],
+   "voxels": 2582,
+   "pack": "kenney/city-kit-roads",
+   "source": "dumpster.glb",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "construction/kenney_city-kit-roads__construction-barrier.vox",
+   "category": "construction",
+   "tags": [],
+   "size_m": [
+    1.2,
+    2.0,
+    1.16
+   ],
+   "voxels": 2389,
+   "pack": "kenney/city-kit-roads",
+   "source": "construction-barrier.glb",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "cone/kenney_city-kit-roads__construction-cone.vox",
+   "category": "cone",
+   "tags": [],
+   "size_m": [
+    0.56,
+    0.56,
+    0.7
+   ],
+   "voxels": 136,
+   "pack": "kenney/city-kit-roads",
+   "source": "construction-cone.glb",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "construction/kenney_city-kit-roads__construction-fence.vox",
+   "category": "construction",
+   "tags": [],
+   "size_m": [
+    0.6,
+    3.0,
+    1.43
+   ],
+   "voxels": 880,
+   "pack": "kenney/city-kit-roads",
+   "source": "construction-fence.glb",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "construction/kenney_city-kit-roads__construction-light.vox",
+   "category": "construction",
+   "tags": [],
+   "size_m": [
+    0.51,
+    0.51,
+    1.6
+   ],
+   "voxels": 298,
+   "pack": "kenney/city-kit-roads",
+   "source": "construction-light.glb",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "barrier/kenney_retro-urban-kit__detail-barrier-strong-type-a.vox",
+   "category": "barrier",
+   "tags": [],
+   "size_m": [
+    2.0,
+    0.75,
+    1.0
+   ],
+   "voxels": 1400,
+   "pack": "kenney/retro-urban-kit",
+   "source": "detail-barrier-strong-type-a.glb",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "barrier/kenney_retro-urban-kit__detail-barrier-strong-type-b.vox",
+   "category": "barrier",
+   "tags": [],
+   "size_m": [
+    2.0,
+    0.75,
+    1.0
+   ],
+   "voxels": 1400,
+   "pack": "kenney/retro-urban-kit",
+   "source": "detail-barrier-strong-type-b.glb",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "war_barrier/kenney_retro-urban-kit__detail-barrier-strong-damaged.vox",
+   "category": "war_barrier",
+   "tags": [],
+   "size_m": [
+    2.0,
+    0.75,
+    1.0
+   ],
+   "voxels": 1178,
+   "pack": "kenney/retro-urban-kit",
+   "source": "detail-barrier-strong-damaged.glb",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "scaffolding/kenney_retro-urban-kit__scaffolding-structure.vox",
+   "category": "scaffolding",
+   "tags": [],
+   "size_m": [
+    3.2,
+    3.2,
+    3.2
+   ],
+   "voxels": 2844,
+   "pack": "kenney/retro-urban-kit",
+   "source": "scaffolding-structure.glb",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "pallet/kenney_retro-urban-kit__pallet.vox",
+   "category": "pallet",
+   "tags": [],
+   "size_m": [
+    1.2,
+    1.2,
+    0.18
+   ],
+   "voxels": 192,
+   "pack": "kenney/retro-urban-kit",
+   "source": "pallet.glb",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "bollard/quaternius_downtown__Prop_Bollard.vox",
+   "category": "bollard",
+   "tags": [],
+   "size_m": [
+    0.22,
+    0.23,
+    0.89
+   ],
+   "voxels": 44,
+   "pack": "quaternius/downtown",
+   "source": "Prop_Bollard.gltf",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "planter/quaternius_downtown__Prop_Planter_Single.vox",
+   "category": "planter",
+   "tags": [],
+   "size_m": [
+    2.0,
+    2.0,
+    0.6
+   ],
+   "voxels": 925,
+   "pack": "quaternius/downtown",
+   "source": "Prop_Planter_Single.gltf",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "roof_ac/quaternius_downtown__Prop_ACUnit.vox",
+   "category": "roof_ac",
+   "tags": [],
+   "size_m": [
+    0.89,
+    0.35,
+    0.6
+   ],
+   "voxels": 252,
+   "pack": "quaternius/downtown",
+   "source": "Prop_ACUnit.gltf",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "roof_tank/kenney_city-kit-industrial__detail-tank.vox",
+   "category": "roof_tank",
+   "tags": [],
+   "size_m": [
+    7.15,
+    4.34,
+    3.5
+   ],
+   "voxels": 46545,
+   "pack": "kenney/city-kit-industrial",
+   "source": "detail-tank.glb",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "roof_tower/kenney_city-kit-industrial__water-tower.vox",
+   "category": "roof_tower",
+   "tags": [],
+   "size_m": [
+    3.58,
+    3.5,
+    9.0
+   ],
+   "voxels": 26083,
+   "pack": "kenney/city-kit-industrial",
+   "source": "water-tower.glb",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "roof_chimney/kenney_city-kit-industrial__chimney-small.vox",
+   "category": "roof_chimney",
+   "tags": [],
+   "size_m": [
+    1.0,
+    1.0,
+    2.5
+   ],
+   "voxels": 1535,
+   "pack": "kenney/city-kit-industrial",
+   "source": "chimney-small.glb",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "roof_chimney/kenney_city-kit-industrial__chimney-medium.vox",
+   "category": "roof_chimney",
+   "tags": [],
+   "size_m": [
+    0.82,
+    0.82,
+    3.5
+   ],
+   "voxels": 1649,
+   "pack": "kenney/city-kit-industrial",
+   "source": "chimney-medium.glb",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "roof_solar/kenney_city-kit-industrial__solar-panel-landscape.vox",
+   "category": "roof_solar",
+   "tags": [],
+   "size_m": [
+    2.0,
+    1.11,
+    0.74
+   ],
+   "voxels": 798,
+   "pack": "kenney/city-kit-industrial",
+   "source": "solar-panel-landscape.glb",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "cornice_brick/quaternius_downtown__Cornice_Brick_Center.vox",
+   "category": "cornice_brick",
+   "tags": [],
+   "size_m": [
+    2.0,
+    0.4,
+    1.0
+   ],
+   "voxels": 300,
+   "pack": "quaternius/downtown",
+   "source": "Cornice_Brick_Center.gltf",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "cornice_metal/quaternius_downtown__Cornice_Metal_Center.vox",
+   "category": "cornice_metal",
+   "tags": [],
+   "size_m": [
+    2.0,
+    0.2,
+    1.0
+   ],
+   "voxels": 380,
+   "pack": "quaternius/downtown",
+   "source": "Cornice_Metal_Center.gltf",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "cornice_trim/quaternius_downtown__Cornice_Trim_Center.vox",
+   "category": "cornice_trim",
+   "tags": [],
+   "size_m": [
+    2.0,
+    0.63,
+    1.0
+   ],
+   "voxels": 553,
+   "pack": "quaternius/downtown",
+   "source": "Cornice_Trim_Center.gltf",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "awning/kenney_retro-urban-kit__detail-awning-small.vox",
+   "category": "awning",
+   "tags": [],
+   "size_m": [
+    2.2,
+    1.1,
+    1.03
+   ],
+   "voxels": 546,
+   "pack": "kenney/retro-urban-kit",
+   "source": "detail-awning-small.glb",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "awning/kenney_retro-urban-kit__detail-awning-wide.vox",
+   "category": "awning",
+   "tags": [],
+   "size_m": [
+    4.0,
+    1.2,
+    1.12
+   ],
+   "voxels": 998,
+   "pack": "kenney/retro-urban-kit",
+   "source": "detail-awning-wide.glb",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "awning/kenney_city-kit-commercial__detail-awning.vox",
+   "category": "awning",
+   "tags": [],
+   "size_m": [
+    2.5,
+    0.92,
+    2.5
+   ],
+   "voxels": 1124,
+   "pack": "kenney/city-kit-commercial",
+   "source": "detail-awning.glb",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "awning/kenney_city-kit-commercial__detail-awning-wide.vox",
+   "category": "awning",
+   "tags": [],
+   "size_m": [
+    5.0,
+    0.92,
+    2.5
+   ],
+   "voxels": 1891,
+   "pack": "kenney/city-kit-commercial",
+   "source": "detail-awning-wide.glb",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "fire_escape/kenney_retro-urban-kit__balcony-type-a.vox",
+   "category": "fire_escape",
+   "tags": [],
+   "size_m": [
+    3.0,
+    0.85,
+    0.84
+   ],
+   "voxels": 638,
+   "pack": "kenney/retro-urban-kit",
+   "source": "balcony-type-a.glb",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "fire_escape_ladder/kenney_retro-urban-kit__balcony-ladder-top.vox",
+   "category": "fire_escape_ladder",
+   "tags": [],
+   "size_m": [
+    3.0,
+    0.85,
+    0.84
+   ],
+   "voxels": 582,
+   "pack": "kenney/retro-urban-kit",
+   "source": "balcony-ladder-top.glb",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "car/kenney_car-kit__sedan.vox",
+   "category": "car",
+   "tags": [],
+   "size_m": [
+    2.76,
+    4.7,
+    2.4
+   ],
+   "voxels": 16644,
+   "pack": "kenney/car-kit",
+   "source": "sedan.glb",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "car/kenney_car-kit__sedan-sports.vox",
+   "category": "car",
+   "tags": [],
+   "size_m": [
+    2.35,
+    4.6,
+    1.98
+   ],
+   "voxels": 14540,
+   "pack": "kenney/car-kit",
+   "source": "sedan-sports.glb",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "car/kenney_car-kit__hatchback-sports.vox",
+   "category": "car",
+   "tags": [],
+   "size_m": [
+    1.92,
+    4.2,
+    1.62
+   ],
+   "voxels": 9245,
+   "pack": "kenney/car-kit",
+   "source": "hatchback-sports.glb",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "car/kenney_car-kit__suv.vox",
+   "category": "car",
+   "tags": [],
+   "size_m": [
+    2.72,
+    4.9,
+    2.36
+   ],
+   "voxels": 17918,
+   "pack": "kenney/car-kit",
+   "source": "suv.glb",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "car/kenney_car-kit__taxi.vox",
+   "category": "car",
+   "tags": [],
+   "size_m": [
+    2.62,
+    4.8,
+    2.62
+   ],
+   "voxels": 15648,
+   "pack": "kenney/car-kit",
+   "source": "taxi.glb",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "car/kenney_car-kit__van.vox",
+   "category": "car",
+   "tags": [],
+   "size_m": [
+    2.89,
+    5.3,
+    2.6
+   ],
+   "voxels": 25318,
+   "pack": "kenney/car-kit",
+   "source": "van.glb",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "car/kenney_car-kit__police.vox",
+   "category": "car",
+   "tags": [],
+   "size_m": [
+    2.37,
+    4.9,
+    2.05
+   ],
+   "voxels": 11938,
+   "pack": "kenney/car-kit",
+   "source": "police.glb",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "car_big/kenney_car-kit__ambulance.vox",
+   "category": "car_big",
+   "tags": [],
+   "size_m": [
+    2.95,
+    6.4,
+    3.54
+   ],
+   "voxels": 43360,
+   "pack": "kenney/car-kit",
+   "source": "ambulance.glb",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "car_big/kenney_car-kit__delivery.vox",
+   "category": "car_big",
+   "tags": [],
+   "size_m": [
+    3.14,
+    6.8,
+    3.45
+   ],
+   "voxels": 46793,
+   "pack": "kenney/car-kit",
+   "source": "delivery.glb",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "car_big/kenney_car-kit__truck.vox",
+   "category": "car_big",
+   "tags": [],
+   "size_m": [
+    3.97,
+    7.8,
+    3.44
+   ],
+   "voxels": 45709,
+   "pack": "kenney/car-kit",
+   "source": "truck.glb",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "car_big/kenney_car-kit__garbage-truck.vox",
+   "category": "car_big",
+   "tags": [],
+   "size_m": [
+    4.17,
+    9.0,
+    4.17
+   ],
+   "voxels": 80370,
+   "pack": "kenney/car-kit",
+   "source": "garbage-truck.glb",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "car_big/kenney_car-kit__firetruck.vox",
+   "category": "car_big",
+   "tags": [],
+   "size_m": [
+    4.41,
+    10.0,
+    5.0
+   ],
+   "voxels": 169793,
+   "pack": "kenney/car-kit",
+   "source": "firetruck.glb",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "wreck/kenney_car-kit__sedan_burnt.vox",
+   "category": "wreck",
+   "tags": [],
+   "size_m": [
+    2.76,
+    4.7,
+    2.4
+   ],
+   "voxels": 16637,
+   "pack": "kenney/car-kit",
+   "source": "sedan.glb",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "wreck/kenney_car-kit__suv_burnt.vox",
+   "category": "wreck",
+   "tags": [],
+   "size_m": [
+    2.72,
+    4.9,
+    2.36
+   ],
+   "voxels": 17926,
+   "pack": "kenney/car-kit",
+   "source": "suv.glb",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "wreck/kenney_car-kit__van_burnt.vox",
+   "category": "wreck",
+   "tags": [],
+   "size_m": [
+    2.89,
+    5.3,
+    2.6
+   ],
+   "voxels": 25300,
+   "pack": "kenney/car-kit",
+   "source": "van.glb",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "wreck/kenney_car-kit__taxi_burnt.vox",
+   "category": "wreck",
+   "tags": [],
+   "size_m": [
+    2.62,
+    4.8,
+    2.62
+   ],
+   "voxels": 15645,
+   "pack": "kenney/car-kit",
+   "source": "taxi.glb",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "wreck/kenney_car-kit__truck_burnt.vox",
+   "category": "wreck",
+   "tags": [],
+   "size_m": [
+    3.97,
+    7.8,
+    3.44
+   ],
+   "voxels": 45709,
+   "pack": "kenney/car-kit",
+   "source": "truck.glb",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "war_debris/kenney_car-kit__debris-bolt.vox",
+   "category": "war_debris",
+   "tags": [],
+   "size_m": [
+    0.32,
+    0.37,
+    0.48
+   ],
+   "voxels": 48,
+   "pack": "kenney/car-kit",
+   "source": "debris-bolt.glb",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "war_debris/kenney_car-kit__debris-bumper.vox",
+   "category": "war_debris",
+   "tags": [],
+   "size_m": [
+    2.39,
+    0.83,
+    0.74
+   ],
+   "voxels": 672,
+   "pack": "kenney/car-kit",
+   "source": "debris-bumper.glb",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "war_debris/kenney_car-kit__debris-door-window.vox",
+   "category": "war_debris",
+   "tags": [],
+   "size_m": [
+    0.35,
+    1.47,
+    1.66
+   ],
+   "voxels": 566,
+   "pack": "kenney/car-kit",
+   "source": "debris-door-window.glb",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "war_debris/kenney_car-kit__debris-door.vox",
+   "category": "war_debris",
+   "tags": [],
+   "size_m": [
+    0.35,
+    1.47,
+    1.66
+   ],
+   "voxels": 551,
+   "pack": "kenney/car-kit",
+   "source": "debris-door.glb",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "war_debris/kenney_car-kit__debris-drivetrain-axle.vox",
+   "category": "war_debris",
+   "tags": [],
+   "size_m": [
+    2.22,
+    0.64,
+    0.54
+   ],
+   "voxels": 448,
+   "pack": "kenney/car-kit",
+   "source": "debris-drivetrain-axle.glb",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "war_debris/kenney_car-kit__debris-drivetrain.vox",
+   "category": "war_debris",
+   "tags": [],
+   "size_m": [
+    2.22,
+    3.53,
+    0.54
+   ],
+   "voxels": 1022,
+   "pack": "kenney/car-kit",
+   "source": "debris-drivetrain.glb",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "war_debris/kenney_car-kit__debris-nut.vox",
+   "category": "war_debris",
+   "tags": [],
+   "size_m": [
+    0.32,
+    0.37,
+    0.18
+   ],
+   "voxels": 30,
+   "pack": "kenney/car-kit",
+   "source": "debris-nut.glb",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "war_debris/kenney_car-kit__debris-plate-a.vox",
+   "category": "war_debris",
+   "tags": [],
+   "size_m": [
+    1.66,
+    1.66,
+    0.18
+   ],
+   "voxels": 570,
+   "pack": "kenney/car-kit",
+   "source": "debris-plate-a.glb",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "war_debris/kenney_car-kit__debris-plate-b.vox",
+   "category": "war_debris",
+   "tags": [],
+   "size_m": [
+    1.66,
+    1.66,
+    0.37
+   ],
+   "voxels": 838,
+   "pack": "kenney/car-kit",
+   "source": "debris-plate-b.glb",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "war_debris/kenney_car-kit__debris-plate-small-a.vox",
+   "category": "war_debris",
+   "tags": [],
+   "size_m": [
+    0.83,
+    0.83,
+    0.18
+   ],
+   "voxels": 160,
+   "pack": "kenney/car-kit",
+   "source": "debris-plate-small-a.glb",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "war_debris/kenney_car-kit__debris-plate-small-b.vox",
+   "category": "war_debris",
+   "tags": [],
+   "size_m": [
+    0.83,
+    0.83,
+    0.37
+   ],
+   "voxels": 246,
+   "pack": "kenney/car-kit",
+   "source": "debris-plate-small-b.glb",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "war_debris/kenney_car-kit__debris-spoiler-a.vox",
+   "category": "war_debris",
+   "tags": [],
+   "size_m": [
+    2.02,
+    0.44,
+    0.55
+   ],
+   "voxels": 338,
+   "pack": "kenney/car-kit",
+   "source": "debris-spoiler-a.glb",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "war_debris/kenney_car-kit__debris-spoiler-b.vox",
+   "category": "war_debris",
+   "tags": [],
+   "size_m": [
+    1.84,
+    0.62,
+    0.64
+   ],
+   "voxels": 416,
+   "pack": "kenney/car-kit",
+   "source": "debris-spoiler-b.glb",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "war_debris/kenney_car-kit__debris-tire.vox",
+   "category": "war_debris",
+   "tags": [],
+   "size_m": [
+    0.64,
+    1.1,
+    1.1
+   ],
+   "voxels": 637,
+   "pack": "kenney/car-kit",
+   "source": "debris-tire.glb",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "barrel/kenney_survival-kit__barrel.vox",
+   "category": "barrel",
+   "tags": [],
+   "size_m": [
+    0.62,
+    0.62,
+    0.9
+   ],
+   "voxels": 371,
+   "pack": "kenney/survival-kit",
+   "source": "barrel.glb",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "barrel/kenney_survival-kit__barrel-open.vox",
+   "category": "barrel",
+   "tags": [],
+   "size_m": [
+    0.62,
+    0.62,
+    0.9
+   ],
+   "voxels": 255,
+   "pack": "kenney/survival-kit",
+   "source": "barrel-open.glb",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "crate/kenney_survival-kit__box-large.vox",
+   "category": "crate",
+   "tags": [],
+   "size_m": [
+    1.0,
+    2.0,
+    1.0
+   ],
+   "voxels": 2000,
+   "pack": "kenney/survival-kit",
+   "source": "box-large.glb",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "war_barricade/kenney_survival-kit__fence-fortified.vox",
+   "category": "war_barricade",
+   "tags": [],
+   "size_m": [
+    1.84,
+    0.19,
+    1.9
+   ],
+   "voxels": 464,
+   "pack": "kenney/survival-kit",
+   "source": "fence-fortified.glb",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "war_barricade/kenney_survival-kit__metal-panel-screws.vox",
+   "category": "war_barricade",
+   "tags": [],
+   "size_m": [
+    2.0,
+    0.25,
+    2.0
+   ],
+   "voxels": 960,
+   "pack": "kenney/survival-kit",
+   "source": "metal-panel-screws.glb",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "war_camp/kenney_survival-kit__tent-canvas.vox",
+   "category": "war_camp",
+   "tags": [],
+   "size_m": [
+    2.51,
+    2.51,
+    2.2
+   ],
+   "voxels": 2088,
+   "pack": "kenney/survival-kit",
+   "source": "tent-canvas.glb",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "tree/kenney_nature-kit__tree_default.vox",
+   "category": "tree",
+   "tags": [],
+   "size_m": [
+    3.09,
+    2.68,
+    7.0
+   ],
+   "voxels": 18526,
+   "pack": "kenney/nature-kit",
+   "source": "tree_default.glb",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "tree/kenney_nature-kit__tree_oak.vox",
+   "category": "tree",
+   "tags": [],
+   "size_m": [
+    4.18,
+    4.83,
+    8.0
+   ],
+   "voxels": 59877,
+   "pack": "kenney/nature-kit",
+   "source": "tree_oak.glb",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "tree/kenney_nature-kit__tree_detailed.vox",
+   "category": "tree",
+   "tags": [],
+   "size_m": [
+    4.77,
+    4.29,
+    7.5
+   ],
+   "voxels": 28320,
+   "pack": "kenney/nature-kit",
+   "source": "tree_detailed.glb",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "tree/kenney_nature-kit__tree_fat.vox",
+   "category": "tree",
+   "tags": [],
+   "size_m": [
+    4.27,
+    3.69,
+    6.5
+   ],
+   "voxels": 44516,
+   "pack": "kenney/nature-kit",
+   "source": "tree_fat.glb",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "tree_fall/kenney_nature-kit__tree_default_fall.vox",
+   "category": "tree_fall",
+   "tags": [],
+   "size_m": [
+    3.09,
+    2.68,
+    7.0
+   ],
+   "voxels": 18613,
+   "pack": "kenney/nature-kit",
+   "source": "tree_default_fall.glb",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "tree_fall/kenney_nature-kit__tree_oak_fall.vox",
+   "category": "tree_fall",
+   "tags": [],
+   "size_m": [
+    4.18,
+    4.83,
+    8.0
+   ],
+   "voxels": 59832,
+   "pack": "kenney/nature-kit",
+   "source": "tree_oak_fall.glb",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "bush/kenney_nature-kit__plant_bushLarge.vox",
+   "category": "bush",
+   "tags": [],
+   "size_m": [
+    2.16,
+    1.93,
+    1.4
+   ],
+   "voxels": 802,
+   "pack": "kenney/nature-kit",
+   "source": "plant_bushLarge.glb",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "furniture/kenney_furniture-kit__bathroomCabinet.vox",
+   "category": "furniture",
+   "tags": [],
+   "size_m": [
+    0.44,
+    0.25,
+    0.74
+   ],
+   "voxels": 120,
+   "pack": "kenney/furniture-kit",
+   "source": "bathroomCabinet.glb",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "furniture/kenney_furniture-kit__bathroomCabinetDrawer.vox",
+   "category": "furniture",
+   "tags": [],
+   "size_m": [
+    0.82,
+    0.61,
+    0.9
+   ],
+   "voxels": 435,
+   "pack": "kenney/furniture-kit",
+   "source": "bathroomCabinetDrawer.glb",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "furniture/kenney_furniture-kit__bathroomMirror.vox",
+   "category": "furniture",
+   "tags": [],
+   "size_m": [
+    0.57,
+    0.27,
+    0.83
+   ],
+   "voxels": 65,
+   "pack": "kenney/furniture-kit",
+   "source": "bathroomMirror.glb",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "furniture/kenney_furniture-kit__bathroomSink.vox",
+   "category": "furniture",
+   "tags": [],
+   "size_m": [
+    0.65,
+    0.55,
+    1.06
+   ],
+   "voxels": 217,
+   "pack": "kenney/furniture-kit",
+   "source": "bathroomSink.glb",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "furniture/kenney_furniture-kit__bathroomSinkSquare.vox",
+   "category": "furniture",
+   "tags": [],
+   "size_m": [
+    0.82,
+    0.57,
+    1.1
+   ],
+   "voxels": 239,
+   "pack": "kenney/furniture-kit",
+   "source": "bathroomSinkSquare.glb",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "furniture/kenney_furniture-kit__bathtub.vox",
+   "category": "furniture",
+   "tags": [],
+   "size_m": [
+    2.26,
+    1.06,
+    0.8
+   ],
+   "voxels": 1255,
+   "pack": "kenney/furniture-kit",
+   "source": "bathtub.glb",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "furniture/kenney_furniture-kit__bear.vox",
+   "category": "furniture",
+   "tags": [],
+   "size_m": [
+    0.74,
+    0.47,
+    0.85
+   ],
+   "voxels": 139,
+   "pack": "kenney/furniture-kit",
+   "source": "bear.glb",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "furniture/kenney_furniture-kit__bedBunk.vox",
+   "category": "furniture",
+   "tags": [],
+   "size_m": [
+    1.08,
+    2.08,
+    1.61
+   ],
+   "voxels": 1941,
+   "pack": "kenney/furniture-kit",
+   "source": "bedBunk.glb",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "furniture/kenney_furniture-kit__bedDouble.vox",
+   "category": "furniture",
+   "tags": [],
+   "size_m": [
+    1.82,
+    2.14,
+    0.71
+   ],
+   "voxels": 2222,
+   "pack": "kenney/furniture-kit",
+   "source": "bedDouble.glb",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "furniture/kenney_furniture-kit__bedSingle.vox",
+   "category": "furniture",
+   "tags": [],
+   "size_m": [
+    1.08,
+    2.14,
+    0.71
+   ],
+   "voxels": 1302,
+   "pack": "kenney/furniture-kit",
+   "source": "bedSingle.glb",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "furniture/kenney_furniture-kit__bench.vox",
+   "category": "furniture",
+   "tags": [],
+   "size_m": [
+    0.76,
+    0.38,
+    0.89
+   ],
+   "voxels": 141,
+   "pack": "kenney/furniture-kit",
+   "source": "bench.glb",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "furniture/kenney_furniture-kit__benchCushion.vox",
+   "category": "furniture",
+   "tags": [],
+   "size_m": [
+    0.76,
+    0.38,
+    0.87
+   ],
+   "voxels": 145,
+   "pack": "kenney/furniture-kit",
+   "source": "benchCushion.glb",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "furniture/kenney_furniture-kit__benchCushionLow.vox",
+   "category": "furniture",
+   "tags": [],
+   "size_m": [
+    0.8,
+    0.42,
+    0.38
+   ],
+   "voxels": 112,
+   "pack": "kenney/furniture-kit",
+   "source": "benchCushionLow.glb",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "furniture/kenney_furniture-kit__bookcaseClosed.vox",
+   "category": "furniture",
+   "tags": [],
+   "size_m": [
+    0.76,
+    0.47,
+    1.61
+   ],
+   "voxels": 447,
+   "pack": "kenney/furniture-kit",
+   "source": "bookcaseClosed.glb",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "furniture/kenney_furniture-kit__bookcaseClosedDoors.vox",
+   "category": "furniture",
+   "tags": [],
+   "size_m": [
+    0.76,
+    0.47,
+    1.61
+   ],
+   "voxels": 649,
+   "pack": "kenney/furniture-kit",
+   "source": "bookcaseClosedDoors.glb",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "furniture/kenney_furniture-kit__bookcaseClosedWide.vox",
+   "category": "furniture",
+   "tags": [],
+   "size_m": [
+    1.52,
+    0.47,
+    1.5
+   ],
+   "voxels": 811,
+   "pack": "kenney/furniture-kit",
+   "source": "bookcaseClosedWide.glb",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "furniture/kenney_furniture-kit__bookcaseOpen.vox",
+   "category": "furniture",
+   "tags": [],
+   "size_m": [
+    0.76,
+    0.47,
+    1.67
+   ],
+   "voxels": 368,
+   "pack": "kenney/furniture-kit",
+   "source": "bookcaseOpen.glb",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "furniture/kenney_furniture-kit__bookcaseOpenLow.vox",
+   "category": "furniture",
+   "tags": [],
+   "size_m": [
+    0.76,
+    0.47,
+    0.76
+   ],
+   "voxels": 195,
+   "pack": "kenney/furniture-kit",
+   "source": "bookcaseOpenLow.glb",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "furniture/kenney_furniture-kit__books.vox",
+   "category": "furniture",
+   "tags": [],
+   "size_m": [
+    0.29,
+    0.18,
+    0.2
+   ],
+   "voxels": 12,
+   "pack": "kenney/furniture-kit",
+   "source": "books.glb",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "furniture/kenney_furniture-kit__cabinetBed.vox",
+   "category": "furniture",
+   "tags": [],
+   "size_m": [
+    0.51,
+    0.41,
+    0.44
+   ],
+   "voxels": 110,
+   "pack": "kenney/furniture-kit",
+   "source": "cabinetBed.glb",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "furniture/kenney_furniture-kit__cabinetBedDrawer.vox",
+   "category": "furniture",
+   "tags": [],
+   "size_m": [
+    0.51,
+    0.41,
+    0.5
+   ],
+   "voxels": 137,
+   "pack": "kenney/furniture-kit",
+   "source": "cabinetBedDrawer.glb",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "furniture/kenney_furniture-kit__cabinetBedDrawerTable.vox",
+   "category": "furniture",
+   "tags": [],
+   "size_m": [
+    0.51,
+    0.41,
+    0.5
+   ],
+   "voxels": 107,
+   "pack": "kenney/furniture-kit",
+   "source": "cabinetBedDrawerTable.glb",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "furniture/kenney_furniture-kit__cabinetTelevision.vox",
+   "category": "furniture",
+   "tags": [],
+   "size_m": [
+    1.52,
+    0.47,
+    0.59
+   ],
+   "voxels": 380,
+   "pack": "kenney/furniture-kit",
+   "source": "cabinetTelevision.glb",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "furniture/kenney_furniture-kit__cabinetTelevisionDoors.vox",
+   "category": "furniture",
+   "tags": [],
+   "size_m": [
+    1.52,
+    0.49,
+    0.59
+   ],
+   "voxels": 480,
+   "pack": "kenney/furniture-kit",
+   "source": "cabinetTelevisionDoors.glb",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "furniture/kenney_furniture-kit__cardboardBoxClosed.vox",
+   "category": "furniture",
+   "tags": [],
+   "size_m": [
+    0.4,
+    0.4,
+    0.53
+   ],
+   "voxels": 132,
+   "pack": "kenney/furniture-kit",
+   "source": "cardboardBoxClosed.glb",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "furniture/kenney_furniture-kit__cardboardBoxOpen.vox",
+   "category": "furniture",
+   "tags": [],
+   "size_m": [
+    0.71,
+    0.4,
+    0.53
+   ],
+   "voxels": 110,
+   "pack": "kenney/furniture-kit",
+   "source": "cardboardBoxOpen.glb",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "furniture/kenney_furniture-kit__ceilingFan.vox",
+   "category": "furniture",
+   "tags": [],
+   "size_m": [
+    0.86,
+    1.0,
+    0.25
+   ],
+   "voxels": 54,
+   "pack": "kenney/furniture-kit",
+   "source": "ceilingFan.glb",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "furniture/kenney_furniture-kit__chair.vox",
+   "category": "furniture",
+   "tags": [],
+   "size_m": [
+    0.38,
+    0.38,
+    0.89
+   ],
+   "voxels": 74,
+   "pack": "kenney/furniture-kit",
+   "source": "chair.glb",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "furniture/kenney_furniture-kit__chairCushion.vox",
+   "category": "furniture",
+   "tags": [],
+   "size_m": [
+    0.38,
+    0.38,
+    0.87
+   ],
+   "voxels": 75,
+   "pack": "kenney/furniture-kit",
+   "source": "chairCushion.glb",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "furniture/kenney_furniture-kit__chairDesk.vox",
+   "category": "furniture",
+   "tags": [],
+   "size_m": [
+    0.64,
+    0.6,
+    1.15
+   ],
+   "voxels": 200,
+   "pack": "kenney/furniture-kit",
+   "source": "chairDesk.glb",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "furniture/kenney_furniture-kit__chairModernCushion.vox",
+   "category": "furniture",
+   "tags": [],
+   "size_m": [
+    0.38,
+    0.38,
+    0.87
+   ],
+   "voxels": 60,
+   "pack": "kenney/furniture-kit",
+   "source": "chairModernCushion.glb",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "furniture/kenney_furniture-kit__chairModernFrameCushion.vox",
+   "category": "furniture",
+   "tags": [],
+   "size_m": [
+    0.38,
+    0.38,
+    0.87
+   ],
+   "voxels": 54,
+   "pack": "kenney/furniture-kit",
+   "source": "chairModernFrameCushion.glb",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "furniture/kenney_furniture-kit__chairRounded.vox",
+   "category": "furniture",
+   "tags": [],
+   "size_m": [
+    0.38,
+    0.38,
+    0.86
+   ],
+   "voxels": 76,
+   "pack": "kenney/furniture-kit",
+   "source": "chairRounded.glb",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "furniture/kenney_furniture-kit__coatRack.vox",
+   "category": "furniture",
+   "tags": [],
+   "size_m": [
+    0.85,
+    0.26,
+    0.53
+   ],
+   "voxels": 93,
+   "pack": "kenney/furniture-kit",
+   "source": "coatRack.glb",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "furniture/kenney_furniture-kit__coatRackStanding.vox",
+   "category": "furniture",
+   "tags": [],
+   "size_m": [
+    0.52,
+    0.52,
+    1.46
+   ],
+   "voxels": 56,
+   "pack": "kenney/furniture-kit",
+   "source": "coatRackStanding.glb",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "furniture/kenney_furniture-kit__computerKeyboard.vox",
+   "category": "furniture",
+   "tags": [],
+   "size_m": [
+    0.54,
+    0.22,
+    0.05
+   ],
+   "voxels": 18,
+   "pack": "kenney/furniture-kit",
+   "source": "computerKeyboard.glb",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "furniture/kenney_furniture-kit__computerMouse.vox",
+   "category": "furniture",
+   "tags": [],
+   "size_m": [
+    0.09,
+    0.16,
+    0.04
+   ],
+   "voxels": 2,
+   "pack": "kenney/furniture-kit",
+   "source": "computerMouse.glb",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "furniture/kenney_furniture-kit__computerScreen.vox",
+   "category": "furniture",
+   "tags": [],
+   "size_m": [
+    0.75,
+    0.2,
+    0.56
+   ],
+   "voxels": 80,
+   "pack": "kenney/furniture-kit",
+   "source": "computerScreen.glb",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "furniture/kenney_furniture-kit__desk.vox",
+   "category": "furniture",
+   "tags": [],
+   "size_m": [
+    1.4,
+    0.75,
+    0.73
+   ],
+   "voxels": 442,
+   "pack": "kenney/furniture-kit",
+   "source": "desk.glb",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "furniture/kenney_furniture-kit__deskCorner.vox",
+   "category": "furniture",
+   "tags": [],
+   "size_m": [
+    1.85,
+    1.85,
+    0.73
+   ],
+   "voxels": 973,
+   "pack": "kenney/furniture-kit",
+   "source": "deskCorner.glb",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "furniture/kenney_furniture-kit__doorway.vox",
+   "category": "furniture",
+   "tags": [],
+   "size_m": [
+    0.92,
+    0.22,
+    1.92
+   ],
+   "voxels": 403,
+   "pack": "kenney/furniture-kit",
+   "source": "doorway.glb",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "furniture/kenney_furniture-kit__doorwayFront.vox",
+   "category": "furniture",
+   "tags": [],
+   "size_m": [
+    0.92,
+    0.22,
+    1.92
+   ],
+   "voxels": 388,
+   "pack": "kenney/furniture-kit",
+   "source": "doorwayFront.glb",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "furniture/kenney_furniture-kit__doorwayOpen.vox",
+   "category": "furniture",
+   "tags": [],
+   "size_m": [
+    0.92,
+    0.17,
+    1.92
+   ],
+   "voxels": 148,
+   "pack": "kenney/furniture-kit",
+   "source": "doorwayOpen.glb",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "furniture/kenney_furniture-kit__dryer.vox",
+   "category": "furniture",
+   "tags": [],
+   "size_m": [
+    0.74,
+    0.72,
+    0.89
+   ],
+   "voxels": 540,
+   "pack": "kenney/furniture-kit",
+   "source": "dryer.glb",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "furniture/kenney_furniture-kit__floorCorner.vox",
+   "category": "furniture",
+   "tags": [],
+   "size_m": [
+    1.05,
+    1.05,
+    0.1
+   ],
+   "voxels": 118,
+   "pack": "kenney/furniture-kit",
+   "source": "floorCorner.glb",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "furniture/kenney_furniture-kit__floorCornerRound.vox",
+   "category": "furniture",
+   "tags": [],
+   "size_m": [
+    1.05,
+    1.05,
+    0.1
+   ],
+   "voxels": 120,
+   "pack": "kenney/furniture-kit",
+   "source": "floorCornerRound.glb",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "furniture/kenney_furniture-kit__floorFull.vox",
+   "category": "furniture",
+   "tags": [],
+   "size_m": [
+    1.9,
+    1.9,
+    0.1
+   ],
+   "voxels": 361,
+   "pack": "kenney/furniture-kit",
+   "source": "floorFull.glb",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "furniture/kenney_furniture-kit__floorHalf.vox",
+   "category": "furniture",
+   "tags": [],
+   "size_m": [
+    0.95,
+    1.9,
+    0.1
+   ],
+   "voxels": 190,
+   "pack": "kenney/furniture-kit",
+   "source": "floorHalf.glb",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "furniture/kenney_furniture-kit__hoodLarge.vox",
+   "category": "furniture",
+   "tags": [],
+   "size_m": [
+    0.82,
+    0.54,
+    0.7
+   ],
+   "voxels": 208,
+   "pack": "kenney/furniture-kit",
+   "source": "hoodLarge.glb",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "furniture/kenney_furniture-kit__hoodModern.vox",
+   "category": "furniture",
+   "tags": [],
+   "size_m": [
+    0.82,
+    0.54,
+    0.76
+   ],
+   "voxels": 168,
+   "pack": "kenney/furniture-kit",
+   "source": "hoodModern.glb",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "furniture/kenney_furniture-kit__kitchenBar.vox",
+   "category": "furniture",
+   "tags": [],
+   "size_m": [
+    0.82,
+    0.4,
+    0.8
+   ],
+   "voxels": 288,
+   "pack": "kenney/furniture-kit",
+   "source": "kitchenBar.glb",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "furniture/kenney_furniture-kit__kitchenBarEnd.vox",
+   "category": "furniture",
+   "tags": [],
+   "size_m": [
+    0.19,
+    0.4,
+    0.8
+   ],
+   "voxels": 62,
+   "pack": "kenney/furniture-kit",
+   "source": "kitchenBarEnd.glb",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "furniture/kenney_furniture-kit__kitchenBlender.vox",
+   "category": "furniture",
+   "tags": [],
+   "size_m": [
+    0.26,
+    0.21,
+    0.43
+   ],
+   "voxels": 31,
+   "pack": "kenney/furniture-kit",
+   "source": "kitchenBlender.glb",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "furniture/kenney_furniture-kit__kitchenCabinet.vox",
+   "category": "furniture",
+   "tags": [],
+   "size_m": [
+    0.82,
+    0.85,
+    0.85
+   ],
+   "voxels": 648,
+   "pack": "kenney/furniture-kit",
+   "source": "kitchenCabinet.glb",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "furniture/kenney_furniture-kit__kitchenCabinetCornerInner.vox",
+   "category": "furniture",
+   "tags": [],
+   "size_m": [
+    0.87,
+    0.87,
+    0.85
+   ],
+   "voxels": 665,
+   "pack": "kenney/furniture-kit",
+   "source": "kitchenCabinetCornerInner.glb",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "furniture/kenney_furniture-kit__kitchenCabinetCornerRound.vox",
+   "category": "furniture",
+   "tags": [],
+   "size_m": [
+    0.85,
+    0.85,
+    0.85
+   ],
+   "voxels": 574,
+   "pack": "kenney/furniture-kit",
+   "source": "kitchenCabinetCornerRound.glb",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "furniture/kenney_furniture-kit__kitchenCabinetDrawer.vox",
+   "category": "furniture",
+   "tags": [],
+   "size_m": [
+    0.82,
+    0.85,
+    0.85
+   ],
+   "voxels": 648,
+   "pack": "kenney/furniture-kit",
+   "source": "kitchenCabinetDrawer.glb",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "furniture/kenney_furniture-kit__kitchenCabinetUpper.vox",
+   "category": "furniture",
+   "tags": [],
+   "size_m": [
+    0.82,
+    0.42,
+    0.74
+   ],
+   "voxels": 290,
+   "pack": "kenney/furniture-kit",
+   "source": "kitchenCabinetUpper.glb",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "furniture/kenney_furniture-kit__kitchenCabinetUpperCorner.vox",
+   "category": "furniture",
+   "tags": [],
+   "size_m": [
+    0.41,
+    0.4,
+    0.74
+   ],
+   "voxels": 133,
+   "pack": "kenney/furniture-kit",
+   "source": "kitchenCabinetUpperCorner.glb",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "furniture/kenney_furniture-kit__kitchenCabinetUpperDouble.vox",
+   "category": "furniture",
+   "tags": [],
+   "size_m": [
+    0.82,
+    0.42,
+    0.74
+   ],
+   "voxels": 296,
+   "pack": "kenney/furniture-kit",
+   "source": "kitchenCabinetUpperDouble.glb",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "furniture/kenney_furniture-kit__kitchenCabinetUpperLow.vox",
+   "category": "furniture",
+   "tags": [],
+   "size_m": [
+    0.82,
+    0.42,
+    0.37
+   ],
+   "voxels": 146,
+   "pack": "kenney/furniture-kit",
+   "source": "kitchenCabinetUpperLow.glb",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "furniture/kenney_furniture-kit__kitchenCoffeeMachine.vox",
+   "category": "furniture",
+   "tags": [],
+   "size_m": [
+    0.36,
+    0.46,
+    0.34
+   ],
+   "voxels": 51,
+   "pack": "kenney/furniture-kit",
+   "source": "kitchenCoffeeMachine.glb",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "furniture/kenney_furniture-kit__kitchenFridge.vox",
+   "category": "furniture",
+   "tags": [],
+   "size_m": [
+    0.82,
+    0.55,
+    1.75
+   ],
+   "voxels": 938,
+   "pack": "kenney/furniture-kit",
+   "source": "kitchenFridge.glb",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "furniture/kenney_furniture-kit__kitchenFridgeBuiltIn.vox",
+   "category": "furniture",
+   "tags": [],
+   "size_m": [
+    0.82,
+    0.85,
+    1.65
+   ],
+   "voxels": 1367,
+   "pack": "kenney/furniture-kit",
+   "source": "kitchenFridgeBuiltIn.glb",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "furniture/kenney_furniture-kit__kitchenFridgeLarge.vox",
+   "category": "furniture",
+   "tags": [],
+   "size_m": [
+    0.99,
+    0.77,
+    1.75
+   ],
+   "voxels": 1419,
+   "pack": "kenney/furniture-kit",
+   "source": "kitchenFridgeLarge.glb",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "furniture/kenney_furniture-kit__kitchenFridgeSmall.vox",
+   "category": "furniture",
+   "tags": [],
+   "size_m": [
+    0.82,
+    0.55,
+    1.14
+   ],
+   "voxels": 620,
+   "pack": "kenney/furniture-kit",
+   "source": "kitchenFridgeSmall.glb",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "furniture/kenney_furniture-kit__kitchenMicrowave.vox",
+   "category": "furniture",
+   "tags": [],
+   "size_m": [
+    0.55,
+    0.44,
+    0.34
+   ],
+   "voxels": 116,
+   "pack": "kenney/furniture-kit",
+   "source": "kitchenMicrowave.glb",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "furniture/kenney_furniture-kit__kitchenSink.vox",
+   "category": "furniture",
+   "tags": [],
+   "size_m": [
+    0.82,
+    0.85,
+    0.93
+   ],
+   "voxels": 646,
+   "pack": "kenney/furniture-kit",
+   "source": "kitchenSink.glb",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "furniture/kenney_furniture-kit__kitchenStove.vox",
+   "category": "furniture",
+   "tags": [],
+   "size_m": [
+    0.82,
+    0.85,
+    0.85
+   ],
+   "voxels": 696,
+   "pack": "kenney/furniture-kit",
+   "source": "kitchenStove.glb",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "furniture/kenney_furniture-kit__kitchenStoveElectric.vox",
+   "category": "furniture",
+   "tags": [],
+   "size_m": [
+    0.82,
+    0.85,
+    0.85
+   ],
+   "voxels": 696,
+   "pack": "kenney/furniture-kit",
+   "source": "kitchenStoveElectric.glb",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "furniture/kenney_furniture-kit__lampRoundFloor.vox",
+   "category": "furniture",
+   "tags": [],
+   "size_m": [
+    0.29,
+    0.33,
+    1.63
+   ],
+   "voxels": 70,
+   "pack": "kenney/furniture-kit",
+   "source": "lampRoundFloor.glb",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "furniture/kenney_furniture-kit__lampRoundTable.vox",
+   "category": "furniture",
+   "tags": [],
+   "size_m": [
+    0.29,
+    0.33,
+    0.6
+   ],
+   "voxels": 50,
+   "pack": "kenney/furniture-kit",
+   "source": "lampRoundTable.glb",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "furniture/kenney_furniture-kit__lampSquareCeiling.vox",
+   "category": "furniture",
+   "tags": [],
+   "size_m": [
+    0.23,
+    0.23,
+    0.44
+   ],
+   "voxels": 35,
+   "pack": "kenney/furniture-kit",
+   "source": "lampSquareCeiling.glb",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "furniture/kenney_furniture-kit__lampSquareFloor.vox",
+   "category": "furniture",
+   "tags": [],
+   "size_m": [
+    0.23,
+    0.23,
+    1.63
+   ],
+   "voxels": 148,
+   "pack": "kenney/furniture-kit",
+   "source": "lampSquareFloor.glb",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "furniture/kenney_furniture-kit__lampSquareTable.vox",
+   "category": "furniture",
+   "tags": [],
+   "size_m": [
+    0.23,
+    0.23,
+    0.55
+   ],
+   "voxels": 49,
+   "pack": "kenney/furniture-kit",
+   "source": "lampSquareTable.glb",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "furniture/kenney_furniture-kit__lampWall.vox",
+   "category": "furniture",
+   "tags": [],
+   "size_m": [
+    0.43,
+    0.29,
+    0.18
+   ],
+   "voxels": 23,
+   "pack": "kenney/furniture-kit",
+   "source": "lampWall.glb",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "furniture/kenney_furniture-kit__laptop.vox",
+   "category": "furniture",
+   "tags": [],
+   "size_m": [
+    0.5,
+    0.46,
+    0.31
+   ],
+   "voxels": 53,
+   "pack": "kenney/furniture-kit",
+   "source": "laptop.glb",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "furniture/kenney_furniture-kit__loungeChair.vox",
+   "category": "furniture",
+   "tags": [],
+   "size_m": [
+    0.93,
+    0.78,
+    0.87
+   ],
+   "voxels": 561,
+   "pack": "kenney/furniture-kit",
+   "source": "loungeChair.glb",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "furniture/kenney_furniture-kit__loungeChairRelax.vox",
+   "category": "furniture",
+   "tags": [],
+   "size_m": [
+    0.93,
+    1.28,
+    1.2
+   ],
+   "voxels": 701,
+   "pack": "kenney/furniture-kit",
+   "source": "loungeChairRelax.glb",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "furniture/kenney_furniture-kit__loungeDesignChair.vox",
+   "category": "furniture",
+   "tags": [],
+   "size_m": [
+    1.39,
+    0.78,
+    0.76
+   ],
+   "voxels": 740,
+   "pack": "kenney/furniture-kit",
+   "source": "loungeDesignChair.glb",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "furniture/kenney_furniture-kit__loungeDesignSofa.vox",
+   "category": "furniture",
+   "tags": [],
+   "size_m": [
+    2.13,
+    0.78,
+    0.76
+   ],
+   "voxels": 1123,
+   "pack": "kenney/furniture-kit",
+   "source": "loungeDesignSofa.glb",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "furniture/kenney_furniture-kit__loungeDesignSofaCorner.vox",
+   "category": "furniture",
+   "tags": [],
+   "size_m": [
+    2.56,
+    2.56,
+    0.76
+   ],
+   "voxels": 2315,
+   "pack": "kenney/furniture-kit",
+   "source": "loungeDesignSofaCorner.glb",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "furniture/kenney_furniture-kit__loungeSofa.vox",
+   "category": "furniture",
+   "tags": [],
+   "size_m": [
+    1.86,
+    0.78,
+    0.87
+   ],
+   "voxels": 992,
+   "pack": "kenney/furniture-kit",
+   "source": "loungeSofa.glb",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "furniture/kenney_furniture-kit__loungeSofaCorner.vox",
+   "category": "furniture",
+   "tags": [],
+   "size_m": [
+    1.86,
+    1.86,
+    0.87
+   ],
+   "voxels": 1653,
+   "pack": "kenney/furniture-kit",
+   "source": "loungeSofaCorner.glb",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "furniture/kenney_furniture-kit__loungeSofaLong.vox",
+   "category": "furniture",
+   "tags": [],
+   "size_m": [
+    1.86,
+    1.56,
+    0.87
+   ],
+   "voxels": 1361,
+   "pack": "kenney/furniture-kit",
+   "source": "loungeSofaLong.glb",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "furniture/kenney_furniture-kit__loungeSofaOttoman.vox",
+   "category": "furniture",
+   "tags": [],
+   "size_m": [
+    0.84,
+    0.86,
+    0.44
+   ],
+   "voxels": 387,
+   "pack": "kenney/furniture-kit",
+   "source": "loungeSofaOttoman.glb",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "furniture/kenney_furniture-kit__paneling.vox",
+   "category": "furniture",
+   "tags": [],
+   "size_m": [
+    0.95,
+    0.06,
+    1.13
+   ],
+   "voxels": 120,
+   "pack": "kenney/furniture-kit",
+   "source": "paneling.glb",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "furniture/kenney_furniture-kit__pillow.vox",
+   "category": "furniture",
+   "tags": [],
+   "size_m": [
+    0.44,
+    0.17,
+    0.42
+   ],
+   "voxels": 43,
+   "pack": "kenney/furniture-kit",
+   "source": "pillow.glb",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "furniture/kenney_furniture-kit__pillowBlue.vox",
+   "category": "furniture",
+   "tags": [],
+   "size_m": [
+    0.44,
+    0.12,
+    0.24
+   ],
+   "voxels": 23,
+   "pack": "kenney/furniture-kit",
+   "source": "pillowBlue.glb",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "furniture/kenney_furniture-kit__pillowBlueLong.vox",
+   "category": "furniture",
+   "tags": [],
+   "size_m": [
+    0.98,
+    0.17,
+    0.42
+   ],
+   "voxels": 89,
+   "pack": "kenney/furniture-kit",
+   "source": "pillowBlueLong.glb",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "furniture/kenney_furniture-kit__pillowLong.vox",
+   "category": "furniture",
+   "tags": [],
+   "size_m": [
+    0.73,
+    0.17,
+    0.42
+   ],
+   "voxels": 70,
+   "pack": "kenney/furniture-kit",
+   "source": "pillowLong.glb",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "furniture/kenney_furniture-kit__plantSmall1.vox",
+   "category": "furniture",
+   "tags": [],
+   "size_m": [
+    0.18,
+    0.18,
+    0.27
+   ],
+   "voxels": 12,
+   "pack": "kenney/furniture-kit",
+   "source": "plantSmall1.glb",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "furniture/kenney_furniture-kit__plantSmall2.vox",
+   "category": "furniture",
+   "tags": [],
+   "size_m": [
+    0.18,
+    0.18,
+    0.27
+   ],
+   "voxels": 12,
+   "pack": "kenney/furniture-kit",
+   "source": "plantSmall2.glb",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "furniture/kenney_furniture-kit__plantSmall3.vox",
+   "category": "furniture",
+   "tags": [],
+   "size_m": [
+    0.19,
+    0.16,
+    0.28
+   ],
+   "voxels": 12,
+   "pack": "kenney/furniture-kit",
+   "source": "plantSmall3.glb",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "furniture/kenney_furniture-kit__pottedPlant.vox",
+   "category": "furniture",
+   "tags": [],
+   "size_m": [
+    0.4,
+    0.46,
+    1.24
+   ],
+   "voxels": 132,
+   "pack": "kenney/furniture-kit",
+   "source": "pottedPlant.glb",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "furniture/kenney_furniture-kit__radio.vox",
+   "category": "furniture",
+   "tags": [],
+   "size_m": [
+    0.6,
+    0.19,
+    0.43
+   ],
+   "voxels": 60,
+   "pack": "kenney/furniture-kit",
+   "source": "radio.glb",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "furniture/kenney_furniture-kit__rugDoormat.vox",
+   "category": "furniture",
+   "tags": [],
+   "size_m": [
+    0.82,
+    0.45,
+    0.02
+   ],
+   "voxels": 45,
+   "pack": "kenney/furniture-kit",
+   "source": "rugDoormat.glb",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "furniture/kenney_furniture-kit__rugRectangle.vox",
+   "category": "furniture",
+   "tags": [],
+   "size_m": [
+    2.98,
+    1.75,
+    0.02
+   ],
+   "voxels": 540,
+   "pack": "kenney/furniture-kit",
+   "source": "rugRectangle.glb",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "furniture/kenney_furniture-kit__rugRound.vox",
+   "category": "furniture",
+   "tags": [],
+   "size_m": [
+    1.75,
+    1.75,
+    0.02
+   ],
+   "voxels": 268,
+   "pack": "kenney/furniture-kit",
+   "source": "rugRound.glb",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "furniture/kenney_furniture-kit__rugRounded.vox",
+   "category": "furniture",
+   "tags": [],
+   "size_m": [
+    2.98,
+    1.75,
+    0.02
+   ],
+   "voxels": 487,
+   "pack": "kenney/furniture-kit",
+   "source": "rugRounded.glb",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "furniture/kenney_furniture-kit__rugSquare.vox",
+   "category": "furniture",
+   "tags": [],
+   "size_m": [
+    1.72,
+    1.75,
+    0.02
+   ],
+   "voxels": 324,
+   "pack": "kenney/furniture-kit",
+   "source": "rugSquare.glb",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "furniture/kenney_furniture-kit__shower.vox",
+   "category": "furniture",
+   "tags": [],
+   "size_m": [
+    1.07,
+    1.11,
+    2.08
+   ],
+   "voxels": 1066,
+   "pack": "kenney/furniture-kit",
+   "source": "shower.glb",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "furniture/kenney_furniture-kit__showerRound.vox",
+   "category": "furniture",
+   "tags": [],
+   "size_m": [
+    1.07,
+    1.07,
+    2.08
+   ],
+   "voxels": 1031,
+   "pack": "kenney/furniture-kit",
+   "source": "showerRound.glb",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "furniture/kenney_furniture-kit__sideTable.vox",
+   "category": "furniture",
+   "tags": [],
+   "size_m": [
+    1.02,
+    0.42,
+    0.73
+   ],
+   "voxels": 141,
+   "pack": "kenney/furniture-kit",
+   "source": "sideTable.glb",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "furniture/kenney_furniture-kit__sideTableDrawers.vox",
+   "category": "furniture",
+   "tags": [],
+   "size_m": [
+    1.02,
+    0.42,
+    0.73
+   ],
+   "voxels": 217,
+   "pack": "kenney/furniture-kit",
+   "source": "sideTableDrawers.glb",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "furniture/kenney_furniture-kit__speaker.vox",
+   "category": "furniture",
+   "tags": [],
+   "size_m": [
+    0.28,
+    0.28,
+    1.21
+   ],
+   "voxels": 117,
+   "pack": "kenney/furniture-kit",
+   "source": "speaker.glb",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "furniture/kenney_furniture-kit__speakerSmall.vox",
+   "category": "furniture",
+   "tags": [],
+   "size_m": [
+    0.28,
+    0.25,
+    0.57
+   ],
+   "voxels": 54,
+   "pack": "kenney/furniture-kit",
+   "source": "speakerSmall.glb",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "furniture/kenney_furniture-kit__stairs.vox",
+   "category": "furniture",
+   "tags": [],
+   "size_m": [
+    3.46,
+    1.5,
+    2.55
+   ],
+   "voxels": 7848,
+   "pack": "kenney/furniture-kit",
+   "source": "stairs.glb",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "furniture/kenney_furniture-kit__stairsCorner.vox",
+   "category": "furniture",
+   "tags": [],
+   "size_m": [
+    3.37,
+    2.71,
+    2.55
+   ],
+   "voxels": 10638,
+   "pack": "kenney/furniture-kit",
+   "source": "stairsCorner.glb",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "furniture/kenney_furniture-kit__stairsOpen.vox",
+   "category": "furniture",
+   "tags": [],
+   "size_m": [
+    3.46,
+    1.5,
+    2.55
+   ],
+   "voxels": 1631,
+   "pack": "kenney/furniture-kit",
+   "source": "stairsOpen.glb",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "furniture/kenney_furniture-kit__stairsOpenSingle.vox",
+   "category": "furniture",
+   "tags": [],
+   "size_m": [
+    3.46,
+    1.5,
+    2.55
+   ],
+   "voxels": 1730,
+   "pack": "kenney/furniture-kit",
+   "source": "stairsOpenSingle.glb",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "furniture/kenney_furniture-kit__stoolBar.vox",
+   "category": "furniture",
+   "tags": [],
+   "size_m": [
+    0.5,
+    0.44,
+    0.83
+   ],
+   "voxels": 110,
+   "pack": "kenney/furniture-kit",
+   "source": "stoolBar.glb",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "furniture/kenney_furniture-kit__stoolBarSquare.vox",
+   "category": "furniture",
+   "tags": [],
+   "size_m": [
+    0.29,
+    0.28,
+    0.77
+   ],
+   "voxels": 46,
+   "pack": "kenney/furniture-kit",
+   "source": "stoolBarSquare.glb",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "furniture/kenney_furniture-kit__table.vox",
+   "category": "furniture",
+   "tags": [],
+   "size_m": [
+    1.6,
+    0.85,
+    0.62
+   ],
+   "voxels": 398,
+   "pack": "kenney/furniture-kit",
+   "source": "table.glb",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "furniture/kenney_furniture-kit__tableCloth.vox",
+   "category": "furniture",
+   "tags": [],
+   "size_m": [
+    1.6,
+    0.85,
+    0.62
+   ],
+   "voxels": 420,
+   "pack": "kenney/furniture-kit",
+   "source": "tableCloth.glb",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "furniture/kenney_furniture-kit__tableCoffee.vox",
+   "category": "furniture",
+   "tags": [],
+   "size_m": [
+    1.26,
+    0.76,
+    0.44
+   ],
+   "voxels": 322,
+   "pack": "kenney/furniture-kit",
+   "source": "tableCoffee.glb",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "furniture/kenney_furniture-kit__tableCoffeeGlass.vox",
+   "category": "furniture",
+   "tags": [],
+   "size_m": [
+    1.26,
+    0.76,
+    0.44
+   ],
+   "voxels": 275,
+   "pack": "kenney/furniture-kit",
+   "source": "tableCoffeeGlass.glb",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "furniture/kenney_furniture-kit__tableCoffeeGlassSquare.vox",
+   "category": "furniture",
+   "tags": [],
+   "size_m": [
+    0.76,
+    0.76,
+    0.44
+   ],
+   "voxels": 189,
+   "pack": "kenney/furniture-kit",
+   "source": "tableCoffeeGlassSquare.glb",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "furniture/kenney_furniture-kit__tableCoffeeSquare.vox",
+   "category": "furniture",
+   "tags": [],
+   "size_m": [
+    0.76,
+    0.76,
+    0.44
+   ],
+   "voxels": 213,
+   "pack": "kenney/furniture-kit",
+   "source": "tableCoffeeSquare.glb",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "furniture/kenney_furniture-kit__tableCross.vox",
+   "category": "furniture",
+   "tags": [],
+   "size_m": [
+    1.62,
+    0.85,
+    0.66
+   ],
+   "voxels": 467,
+   "pack": "kenney/furniture-kit",
+   "source": "tableCross.glb",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "furniture/kenney_furniture-kit__tableCrossCloth.vox",
+   "category": "furniture",
+   "tags": [],
+   "size_m": [
+    1.62,
+    0.85,
+    0.66
+   ],
+   "voxels": 467,
+   "pack": "kenney/furniture-kit",
+   "source": "tableCrossCloth.glb",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "furniture/kenney_furniture-kit__tableGlass.vox",
+   "category": "furniture",
+   "tags": [],
+   "size_m": [
+    1.6,
+    0.85,
+    0.62
+   ],
+   "voxels": 314,
+   "pack": "kenney/furniture-kit",
+   "source": "tableGlass.glb",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "furniture/kenney_furniture-kit__tableRound.vox",
+   "category": "furniture",
+   "tags": [],
+   "size_m": [
+    1.32,
+    1.52,
+    0.7
+   ],
+   "voxels": 408,
+   "pack": "kenney/furniture-kit",
+   "source": "tableRound.glb",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "furniture/kenney_furniture-kit__televisionAntenna.vox",
+   "category": "furniture",
+   "tags": [],
+   "size_m": [
+    0.5,
+    0.15,
+    0.2
+   ],
+   "voxels": 19,
+   "pack": "kenney/furniture-kit",
+   "source": "televisionAntenna.glb",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "furniture/kenney_furniture-kit__televisionModern.vox",
+   "category": "furniture",
+   "tags": [],
+   "size_m": [
+    1.3,
+    0.24,
+    0.86
+   ],
+   "voxels": 145,
+   "pack": "kenney/furniture-kit",
+   "source": "televisionModern.glb",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "furniture/kenney_furniture-kit__televisionVintage.vox",
+   "category": "furniture",
+   "tags": [],
+   "size_m": [
+    0.78,
+    0.51,
+    0.51
+   ],
+   "voxels": 250,
+   "pack": "kenney/furniture-kit",
+   "source": "televisionVintage.glb",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "furniture/kenney_furniture-kit__toaster.vox",
+   "category": "furniture",
+   "tags": [],
+   "size_m": [
+    0.36,
+    0.19,
+    0.25
+   ],
+   "voxels": 24,
+   "pack": "kenney/furniture-kit",
+   "source": "toaster.glb",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "furniture/kenney_furniture-kit__toilet.vox",
+   "category": "furniture",
+   "tags": [],
+   "size_m": [
+    0.59,
+    0.91,
+    0.86
+   ],
+   "voxels": 241,
+   "pack": "kenney/furniture-kit",
+   "source": "toilet.glb",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "furniture/kenney_furniture-kit__toiletSquare.vox",
+   "category": "furniture",
+   "tags": [],
+   "size_m": [
+    0.58,
+    0.74,
+    0.86
+   ],
+   "voxels": 225,
+   "pack": "kenney/furniture-kit",
+   "source": "toiletSquare.glb",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "furniture/kenney_furniture-kit__trashcan.vox",
+   "category": "furniture",
+   "tags": [],
+   "size_m": [
+    0.39,
+    0.44,
+    0.81
+   ],
+   "voxels": 142,
+   "pack": "kenney/furniture-kit",
+   "source": "trashcan.glb",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "furniture/kenney_furniture-kit__wall.vox",
+   "category": "furniture",
+   "tags": [],
+   "size_m": [
+    1.9,
+    0.1,
+    2.45
+   ],
+   "voxels": 475,
+   "pack": "kenney/furniture-kit",
+   "source": "wall.glb",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "furniture/kenney_furniture-kit__wallCorner.vox",
+   "category": "furniture",
+   "tags": [],
+   "size_m": [
+    1.05,
+    1.05,
+    2.45
+   ],
+   "voxels": 925,
+   "pack": "kenney/furniture-kit",
+   "source": "wallCorner.glb",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "furniture/kenney_furniture-kit__wallCornerRond.vox",
+   "category": "furniture",
+   "tags": [],
+   "size_m": [
+    1.05,
+    1.05,
+    2.45
+   ],
+   "voxels": 975,
+   "pack": "kenney/furniture-kit",
+   "source": "wallCornerRond.glb",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "furniture/kenney_furniture-kit__wallDoorway.vox",
+   "category": "furniture",
+   "tags": [],
+   "size_m": [
+    1.9,
+    0.17,
+    2.45
+   ],
+   "voxels": 698,
+   "pack": "kenney/furniture-kit",
+   "source": "wallDoorway.glb",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "furniture/kenney_furniture-kit__wallDoorwayWide.vox",
+   "category": "furniture",
+   "tags": [],
+   "size_m": [
+    1.9,
+    0.17,
+    2.45
+   ],
+   "voxels": 410,
+   "pack": "kenney/furniture-kit",
+   "source": "wallDoorwayWide.glb",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "furniture/kenney_furniture-kit__wallHalf.vox",
+   "category": "furniture",
+   "tags": [],
+   "size_m": [
+    0.95,
+    0.1,
+    2.45
+   ],
+   "voxels": 250,
+   "pack": "kenney/furniture-kit",
+   "source": "wallHalf.glb",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "furniture/kenney_furniture-kit__wallWindow.vox",
+   "category": "furniture",
+   "tags": [],
+   "size_m": [
+    1.9,
+    0.17,
+    2.45
+   ],
+   "voxels": 900,
+   "pack": "kenney/furniture-kit",
+   "source": "wallWindow.glb",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "furniture/kenney_furniture-kit__wallWindowSlide.vox",
+   "category": "furniture",
+   "tags": [],
+   "size_m": [
+    1.9,
+    0.17,
+    2.45
+   ],
+   "voxels": 895,
+   "pack": "kenney/furniture-kit",
+   "source": "wallWindowSlide.glb",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "furniture/kenney_furniture-kit__washer.vox",
+   "category": "furniture",
+   "tags": [],
+   "size_m": [
+    0.74,
+    0.74,
+    0.89
+   ],
+   "voxels": 530,
+   "pack": "kenney/furniture-kit",
+   "source": "washer.glb",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "furniture/kenney_furniture-kit__washerDryerStacked.vox",
+   "category": "furniture",
+   "tags": [],
+   "size_m": [
+    0.74,
+    0.74,
+    1.79
+   ],
+   "voxels": 1069,
+   "pack": "kenney/furniture-kit",
+   "source": "washerDryerStacked.glb",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "sign/quaternius_street__Sign_NoParking.vox",
+   "category": "sign",
+   "tags": [],
+   "size_m": [
+    0.13,
+    0.67,
+    2.6
+   ],
+   "voxels": 117,
+   "pack": "quaternius/street",
+   "source": "Sign_NoParking.obj",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "sign/quaternius_street__Sign_Stop.vox",
+   "category": "sign",
+   "tags": [],
+   "size_m": [
+    0.11,
+    0.67,
+    2.6
+   ],
+   "voxels": 102,
+   "pack": "quaternius/street",
+   "source": "Sign_Stop.obj",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "sign/quaternius_street__Sign_Triangle.vox",
+   "category": "sign",
+   "tags": [],
+   "size_m": [
+    0.17,
+    0.75,
+    2.6
+   ],
+   "voxels": 120,
+   "pack": "quaternius/street",
+   "source": "Sign_Triangle.obj",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "street_light/quaternius_street__Streetlight_Single.vox",
+   "category": "street_light",
+   "tags": [],
+   "size_m": [
+    0.85,
+    0.85,
+    7.0
+   ],
+   "voxels": 1163,
+   "pack": "quaternius/street",
+   "source": "Streetlight_Single.obj",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "street_light/quaternius_street__Streetlight_Double.vox",
+   "category": "street_light",
+   "tags": [],
+   "size_m": [
+    0.84,
+    2.01,
+    7.0
+   ],
+   "voxels": 1552,
+   "pack": "quaternius/street",
+   "source": "Streetlight_Double.obj",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "traffic_light/quaternius_street__TrafficLight.vox",
+   "category": "traffic_light",
+   "tags": [],
+   "size_m": [
+    0.65,
+    0.47,
+    4.6
+   ],
+   "voxels": 520,
+   "pack": "quaternius/street",
+   "source": "TrafficLight.obj",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "traffic_light/quaternius_street__TrafficLight_2.vox",
+   "category": "traffic_light",
+   "tags": [],
+   "size_m": [
+    0.5,
+    2.72,
+    4.6
+   ],
+   "voxels": 431,
+   "pack": "quaternius/street",
+   "source": "TrafficLight_2.obj",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "bus/quaternius_transport__Bus.vox",
+   "category": "bus",
+   "tags": [],
+   "size_m": [
+    11.0,
+    4.7,
+    4.51
+   ],
+   "voxels": 195925,
+   "pack": "quaternius/transport",
+   "source": "Bus.obj",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "bus/quaternius_transport__SchoolBus.vox",
+   "category": "bus",
+   "tags": [],
+   "size_m": [
+    10.5,
+    4.28,
+    5.0
+   ],
+   "voxels": 158919,
+   "pack": "quaternius/transport",
+   "source": "SchoolBus.obj",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "bike/quaternius_transport__Bicycle.vox",
+   "category": "bike",
+   "tags": [],
+   "size_m": [
+    0.45,
+    1.75,
+    0.95
+   ],
+   "voxels": 175,
+   "pack": "quaternius/transport",
+   "source": "Bicycle.obj",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "bike/quaternius_transport__SquareFrameBicycle.vox",
+   "category": "bike",
+   "tags": [],
+   "size_m": [
+    0.45,
+    1.75,
+    0.95
+   ],
+   "voxels": 178,
+   "pack": "quaternius/transport",
+   "source": "SquareFrameBicycle.obj",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "car/quaternius_cars__BasicCar.vox",
+   "category": "car",
+   "tags": [],
+   "size_m": [
+    2.15,
+    4.5,
+    1.69
+   ],
+   "voxels": 10033,
+   "pack": "quaternius/cars",
+   "source": "BasicCar.obj",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "car/quaternius_cars__CopCar.vox",
+   "category": "car",
+   "tags": [],
+   "size_m": [
+    2.23,
+    4.8,
+    2.12
+   ],
+   "voxels": 10227,
+   "pack": "quaternius/cars",
+   "source": "CopCar.obj",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "car/quaternius_cars__SimpleCarHigh.vox",
+   "category": "car",
+   "tags": [],
+   "size_m": [
+    2.44,
+    4.6,
+    1.83
+   ],
+   "voxels": 12431,
+   "pack": "quaternius/cars",
+   "source": "SimpleCarHigh.obj",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "car/quaternius_cars__SimpleCarShort.vox",
+   "category": "car",
+   "tags": [],
+   "size_m": [
+    2.06,
+    3.8,
+    1.48
+   ],
+   "voxels": 6222,
+   "pack": "quaternius/cars",
+   "source": "SimpleCarShort.obj",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "car/quaternius_cars__Taxi.vox",
+   "category": "car",
+   "tags": [],
+   "size_m": [
+    2.17,
+    4.7,
+    2.0
+   ],
+   "voxels": 10366,
+   "pack": "quaternius/cars",
+   "source": "Taxi.obj",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "wreck/quaternius_transport__Bus_burnt.vox",
+   "category": "wreck",
+   "tags": [],
+   "size_m": [
+    11.0,
+    4.7,
+    4.51
+   ],
+   "voxels": 195933,
+   "pack": "quaternius/transport",
+   "source": "Bus.obj",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "wreck/quaternius_transport__SchoolBus_burnt.vox",
+   "category": "wreck",
+   "tags": [],
+   "size_m": [
+    10.5,
+    4.28,
+    5.0
+   ],
+   "voxels": 158910,
+   "pack": "quaternius/transport",
+   "source": "SchoolBus.obj",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "wreck/quaternius_cars__BasicCar_burnt.vox",
+   "category": "wreck",
+   "tags": [],
+   "size_m": [
+    2.15,
+    4.5,
+    1.69
+   ],
+   "voxels": 10039,
+   "pack": "quaternius/cars",
+   "source": "BasicCar.obj",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "wreck/quaternius_cars__CopCar_burnt.vox",
+   "category": "wreck",
+   "tags": [],
+   "size_m": [
+    2.23,
+    4.8,
+    2.12
+   ],
+   "voxels": 10225,
+   "pack": "quaternius/cars",
+   "source": "CopCar.obj",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "wreck/quaternius_cars__SimpleCarHigh_burnt.vox",
+   "category": "wreck",
+   "tags": [],
+   "size_m": [
+    2.44,
+    4.6,
+    1.83
+   ],
+   "voxels": 12431,
+   "pack": "quaternius/cars",
+   "source": "SimpleCarHigh.obj",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "wreck/quaternius_cars__SimpleCarShort_burnt.vox",
+   "category": "wreck",
+   "tags": [],
+   "size_m": [
+    2.06,
+    3.8,
+    1.48
+   ],
+   "voxels": 6221,
+   "pack": "quaternius/cars",
+   "source": "SimpleCarShort.obj",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "wreck/quaternius_cars__Taxi_burnt.vox",
+   "category": "wreck",
+   "tags": [],
+   "size_m": [
+    2.17,
+    4.7,
+    2.0
+   ],
+   "voxels": 10367,
+   "pack": "quaternius/cars",
+   "source": "Taxi.obj",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "furniture_q/quaternius_interior__Bathroom_Bathtub.vox",
+   "category": "furniture_q",
+   "tags": [],
+   "size_m": [
+    0.8,
+    1.95,
+    0.63
+   ],
+   "voxels": 672,
+   "pack": "quaternius/interior",
+   "source": "Bathroom_Bathtub.obj",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "furniture_q/quaternius_interior__Bathroom_Mirror1.vox",
+   "category": "furniture_q",
+   "tags": [],
+   "size_m": [
+    0.32,
+    0.05,
+    0.46
+   ],
+   "voxels": 20,
+   "pack": "quaternius/interior",
+   "source": "Bathroom_Mirror1.obj",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "furniture_q/quaternius_interior__Bathroom_Mirror2.vox",
+   "category": "furniture_q",
+   "tags": [],
+   "size_m": [
+    0.27,
+    0.02,
+    0.39
+   ],
+   "voxels": 12,
+   "pack": "quaternius/interior",
+   "source": "Bathroom_Mirror2.obj",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "furniture_q/quaternius_interior__Bathroom_Shower1.vox",
+   "category": "furniture_q",
+   "tags": [],
+   "size_m": [
+    0.95,
+    0.95,
+    1.77
+   ],
+   "voxels": 180,
+   "pack": "quaternius/interior",
+   "source": "Bathroom_Shower1.obj",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "furniture_q/quaternius_interior__Bathroom_Sink.vox",
+   "category": "furniture_q",
+   "tags": [],
+   "size_m": [
+    0.69,
+    0.41,
+    0.72
+   ],
+   "voxels": 112,
+   "pack": "quaternius/interior",
+   "source": "Bathroom_Sink.obj",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "furniture_q/quaternius_interior__Bathroom_Toilet.vox",
+   "category": "furniture_q",
+   "tags": [],
+   "size_m": [
+    0.6,
+    0.85,
+    0.95
+   ],
+   "voxels": 284,
+   "pack": "quaternius/interior",
+   "source": "Bathroom_Toilet.obj",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "furniture_q/quaternius_interior__Bathroom_Toilet2.vox",
+   "category": "furniture_q",
+   "tags": [],
+   "size_m": [
+    0.56,
+    0.77,
+    0.5
+   ],
+   "voxels": 194,
+   "pack": "quaternius/interior",
+   "source": "Bathroom_Toilet2.obj",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "furniture_q/quaternius_interior__Bathroom_ToiletPaper.vox",
+   "category": "furniture_q",
+   "tags": [],
+   "size_m": [
+    0.15,
+    0.09,
+    0.17
+   ],
+   "voxels": 4,
+   "pack": "quaternius/interior",
+   "source": "Bathroom_ToiletPaper.obj",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "furniture_q/quaternius_interior__Bathroom_ToiletPaperPile.vox",
+   "category": "furniture_q",
+   "tags": [],
+   "size_m": [
+    0.17,
+    0.17,
+    0.19
+   ],
+   "voxels": 8,
+   "pack": "quaternius/interior",
+   "source": "Bathroom_ToiletPaperPile.obj",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "furniture_q/quaternius_interior__Bathroom_Towel.vox",
+   "category": "furniture_q",
+   "tags": [],
+   "size_m": [
+    0.59,
+    0.08,
+    0.33
+   ],
+   "voxels": 20,
+   "pack": "quaternius/interior",
+   "source": "Bathroom_Towel.obj",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "furniture_q/quaternius_interior__Bathroom_WashingMachine.vox",
+   "category": "furniture_q",
+   "tags": [],
+   "size_m": [
+    0.65,
+    0.66,
+    0.74
+   ],
+   "voxels": 387,
+   "pack": "quaternius/interior",
+   "source": "Bathroom_WashingMachine.obj",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "furniture_q/quaternius_interior__Bed_Bunk.vox",
+   "category": "furniture_q",
+   "tags": [],
+   "size_m": [
+    1.08,
+    2.0,
+    1.52
+   ],
+   "voxels": 1571,
+   "pack": "quaternius/interior",
+   "source": "Bed_Bunk.obj",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "furniture_q/quaternius_interior__Bed_King.vox",
+   "category": "furniture_q",
+   "tags": [],
+   "size_m": [
+    1.53,
+    1.98,
+    0.61
+   ],
+   "voxels": 1087,
+   "pack": "quaternius/interior",
+   "source": "Bed_King.obj",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "furniture_q/quaternius_interior__Bed_Single.vox",
+   "category": "furniture_q",
+   "tags": [],
+   "size_m": [
+    0.99,
+    1.97,
+    0.68
+   ],
+   "voxels": 801,
+   "pack": "quaternius/interior",
+   "source": "Bed_Single.obj",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "furniture_q/quaternius_interior__Bookshelf.vox",
+   "category": "furniture_q",
+   "tags": [],
+   "size_m": [
+    1.16,
+    0.38,
+    2.22
+   ],
+   "voxels": 584,
+   "pack": "quaternius/interior",
+   "source": "Bookshelf.obj",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "furniture_q/quaternius_interior__Carpet_1.vox",
+   "category": "furniture_q",
+   "tags": [],
+   "size_m": [
+    1.07,
+    1.55,
+    0.02
+   ],
+   "voxels": 176,
+   "pack": "quaternius/interior",
+   "source": "Carpet_1.obj",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "furniture_q/quaternius_interior__Carpet_2.vox",
+   "category": "furniture_q",
+   "tags": [],
+   "size_m": [
+    1.55,
+    1.59,
+    0.02
+   ],
+   "voxels": 256,
+   "pack": "quaternius/interior",
+   "source": "Carpet_2.obj",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "furniture_q/quaternius_interior__Carpet_Round.vox",
+   "category": "furniture_q",
+   "tags": [],
+   "size_m": [
+    1.25,
+    1.27,
+    0.01
+   ],
+   "voxels": 141,
+   "pack": "quaternius/interior",
+   "source": "Carpet_Round.obj",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "furniture_q/quaternius_interior__Chair_1.vox",
+   "category": "furniture_q",
+   "tags": [],
+   "size_m": [
+    0.38,
+    0.41,
+    0.88
+   ],
+   "voxels": 54,
+   "pack": "quaternius/interior",
+   "source": "Chair_1.obj",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "furniture_q/quaternius_interior__Chair_2.vox",
+   "category": "furniture_q",
+   "tags": [],
+   "size_m": [
+    0.38,
+    0.41,
+    0.84
+   ],
+   "voxels": 72,
+   "pack": "quaternius/interior",
+   "source": "Chair_2.obj",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "furniture_q/quaternius_interior__Chair_3.vox",
+   "category": "furniture_q",
+   "tags": [],
+   "size_m": [
+    0.38,
+    0.42,
+    0.85
+   ],
+   "voxels": 75,
+   "pack": "quaternius/interior",
+   "source": "Chair_3.obj",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "furniture_q/quaternius_interior__Chair_4.vox",
+   "category": "furniture_q",
+   "tags": [],
+   "size_m": [
+    0.38,
+    0.41,
+    0.88
+   ],
+   "voxels": 54,
+   "pack": "quaternius/interior",
+   "source": "Chair_4.obj",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "furniture_q/quaternius_interior__Column_Round1.vox",
+   "category": "furniture_q",
+   "tags": [],
+   "size_m": [
+    0.7,
+    0.74,
+    0.89
+   ],
+   "voxels": 314,
+   "pack": "quaternius/interior",
+   "source": "Column_Round1.obj",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "furniture_q/quaternius_interior__Column_Round2.vox",
+   "category": "furniture_q",
+   "tags": [],
+   "size_m": [
+    0.7,
+    0.74,
+    2.0
+   ],
+   "voxels": 589,
+   "pack": "quaternius/interior",
+   "source": "Column_Round2.obj",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "furniture_q/quaternius_interior__Column_Round3.vox",
+   "category": "furniture_q",
+   "tags": [],
+   "size_m": [
+    0.7,
+    0.74,
+    2.71
+   ],
+   "voxels": 725,
+   "pack": "quaternius/interior",
+   "source": "Column_Round3.obj",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "furniture_q/quaternius_interior__Column_SquareBig.vox",
+   "category": "furniture_q",
+   "tags": [],
+   "size_m": [
+    0.45,
+    0.45,
+    2.08
+   ],
+   "voxels": 394,
+   "pack": "quaternius/interior",
+   "source": "Column_SquareBig.obj",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "furniture_q/quaternius_interior__Column_SquareSmall.vox",
+   "category": "furniture_q",
+   "tags": [],
+   "size_m": [
+    0.45,
+    0.45,
+    1.22
+   ],
+   "voxels": 229,
+   "pack": "quaternius/interior",
+   "source": "Column_SquareSmall.obj",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "furniture_q/quaternius_interior__Couch_L.vox",
+   "category": "furniture_q",
+   "tags": [],
+   "size_m": [
+    2.81,
+    2.16,
+    1.13
+   ],
+   "voxels": 2950,
+   "pack": "quaternius/interior",
+   "source": "Couch_L.obj",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "furniture_q/quaternius_interior__Couch_Large1.vox",
+   "category": "furniture_q",
+   "tags": [],
+   "size_m": [
+    2.74,
+    1.0,
+    1.05
+   ],
+   "voxels": 2025,
+   "pack": "quaternius/interior",
+   "source": "Couch_Large1.obj",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "furniture_q/quaternius_interior__Couch_Large2.vox",
+   "category": "furniture_q",
+   "tags": [],
+   "size_m": [
+    2.6,
+    1.0,
+    1.05
+   ],
+   "voxels": 1925,
+   "pack": "quaternius/interior",
+   "source": "Couch_Large2.obj",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "furniture_q/quaternius_interior__Couch_Large3.vox",
+   "category": "furniture_q",
+   "tags": [],
+   "size_m": [
+    3.54,
+    1.51,
+    0.54
+   ],
+   "voxels": 2631,
+   "pack": "quaternius/interior",
+   "source": "Couch_Large3.obj",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "furniture_q/quaternius_interior__Couch_Medium1.vox",
+   "category": "furniture_q",
+   "tags": [],
+   "size_m": [
+    2.34,
+    1.1,
+    0.96
+   ],
+   "voxels": 1649,
+   "pack": "quaternius/interior",
+   "source": "Couch_Medium1.obj",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "furniture_q/quaternius_interior__Couch_Medium2.vox",
+   "category": "furniture_q",
+   "tags": [],
+   "size_m": [
+    2.26,
+    1.0,
+    0.98
+   ],
+   "voxels": 1660,
+   "pack": "quaternius/interior",
+   "source": "Couch_Medium2.obj",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "furniture_q/quaternius_interior__Couch_Small1.vox",
+   "category": "furniture_q",
+   "tags": [],
+   "size_m": [
+    1.44,
+    1.1,
+    0.96
+   ],
+   "voxels": 1080,
+   "pack": "quaternius/interior",
+   "source": "Couch_Small1.obj",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "furniture_q/quaternius_interior__Couch_Small2.vox",
+   "category": "furniture_q",
+   "tags": [],
+   "size_m": [
+    1.06,
+    1.0,
+    0.63
+   ],
+   "voxels": 674,
+   "pack": "quaternius/interior",
+   "source": "Couch_Small2.obj",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "furniture_q/quaternius_interior__Curtains_Double.vox",
+   "category": "furniture_q",
+   "tags": [],
+   "size_m": [
+    1.73,
+    0.24,
+    2.17
+   ],
+   "voxels": 619,
+   "pack": "quaternius/interior",
+   "source": "Curtains_Double.obj",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "furniture_q/quaternius_interior__Curtains_Single.vox",
+   "category": "furniture_q",
+   "tags": [],
+   "size_m": [
+    0.82,
+    0.24,
+    2.17
+   ],
+   "voxels": 319,
+   "pack": "quaternius/interior",
+   "source": "Curtains_Single.obj",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "furniture_q/quaternius_interior__Door_1.vox",
+   "category": "furniture_q",
+   "tags": [],
+   "size_m": [
+    0.87,
+    0.21,
+    2.09
+   ],
+   "voxels": 382,
+   "pack": "quaternius/interior",
+   "source": "Door_1.obj",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "furniture_q/quaternius_interior__Door_2.vox",
+   "category": "furniture_q",
+   "tags": [],
+   "size_m": [
+    0.87,
+    0.21,
+    2.1
+   ],
+   "voxels": 382,
+   "pack": "quaternius/interior",
+   "source": "Door_2.obj",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "furniture_q/quaternius_interior__Door_3.vox",
+   "category": "furniture_q",
+   "tags": [],
+   "size_m": [
+    0.87,
+    0.21,
+    2.09
+   ],
+   "voxels": 380,
+   "pack": "quaternius/interior",
+   "source": "Door_3.obj",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "furniture_q/quaternius_interior__Door_4.vox",
+   "category": "furniture_q",
+   "tags": [],
+   "size_m": [
+    0.87,
+    0.21,
+    2.1
+   ],
+   "voxels": 380,
+   "pack": "quaternius/interior",
+   "source": "Door_4.obj",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "furniture_q/quaternius_interior__Door_5.vox",
+   "category": "furniture_q",
+   "tags": [],
+   "size_m": [
+    0.87,
+    0.21,
+    2.1
+   ],
+   "voxels": 380,
+   "pack": "quaternius/interior",
+   "source": "Door_5.obj",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "furniture_q/quaternius_interior__Door_6.vox",
+   "category": "furniture_q",
+   "tags": [],
+   "size_m": [
+    0.87,
+    0.21,
+    2.1
+   ],
+   "voxels": 382,
+   "pack": "quaternius/interior",
+   "source": "Door_6.obj",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "furniture_q/quaternius_interior__Door_7.vox",
+   "category": "furniture_q",
+   "tags": [],
+   "size_m": [
+    0.87,
+    0.21,
+    2.1
+   ],
+   "voxels": 382,
+   "pack": "quaternius/interior",
+   "source": "Door_7.obj",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "furniture_q/quaternius_interior__Door_8.vox",
+   "category": "furniture_q",
+   "tags": [],
+   "size_m": [
+    0.87,
+    0.22,
+    2.1
+   ],
+   "voxels": 381,
+   "pack": "quaternius/interior",
+   "source": "Door_8.obj",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "furniture_q/quaternius_interior__Door_9.vox",
+   "category": "furniture_q",
+   "tags": [],
+   "size_m": [
+    0.87,
+    0.21,
+    2.1
+   ],
+   "voxels": 380,
+   "pack": "quaternius/interior",
+   "source": "Door_9.obj",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "furniture_q/quaternius_interior__Door_Double.vox",
+   "category": "furniture_q",
+   "tags": [],
+   "size_m": [
+    1.74,
+    0.21,
+    2.09
+   ],
+   "voxels": 765,
+   "pack": "quaternius/interior",
+   "source": "Door_Double.obj",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "furniture_q/quaternius_interior__Drawer_1.vox",
+   "category": "furniture_q",
+   "tags": [],
+   "size_m": [
+    1.4,
+    0.56,
+    0.68
+   ],
+   "voxels": 437,
+   "pack": "quaternius/interior",
+   "source": "Drawer_1.obj",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "furniture_q/quaternius_interior__Drawer_2.vox",
+   "category": "furniture_q",
+   "tags": [],
+   "size_m": [
+    2.02,
+    0.56,
+    0.65
+   ],
+   "voxels": 596,
+   "pack": "quaternius/interior",
+   "source": "Drawer_2.obj",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "furniture_q/quaternius_interior__Drawer_3.vox",
+   "category": "furniture_q",
+   "tags": [],
+   "size_m": [
+    2.08,
+    0.67,
+    0.79
+   ],
+   "voxels": 1176,
+   "pack": "quaternius/interior",
+   "source": "Drawer_3.obj",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "furniture_q/quaternius_interior__Drawer_4.vox",
+   "category": "furniture_q",
+   "tags": [],
+   "size_m": [
+    1.4,
+    0.56,
+    1.04
+   ],
+   "voxels": 772,
+   "pack": "quaternius/interior",
+   "source": "Drawer_4.obj",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "furniture_q/quaternius_interior__Drawer_5.vox",
+   "category": "furniture_q",
+   "tags": [],
+   "size_m": [
+    1.4,
+    0.58,
+    0.67
+   ],
+   "voxels": 588,
+   "pack": "quaternius/interior",
+   "source": "Drawer_5.obj",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "furniture_q/quaternius_interior__Fireplace.vox",
+   "category": "furniture_q",
+   "tags": [],
+   "size_m": [
+    1.62,
+    0.58,
+    1.28
+   ],
+   "voxels": 901,
+   "pack": "quaternius/interior",
+   "source": "Fireplace.obj",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "furniture_q/quaternius_interior__Fork.vox",
+   "category": "furniture_q",
+   "tags": [],
+   "size_m": [
+    0.02,
+    0.2,
+    0.01
+   ],
+   "voxels": 3,
+   "pack": "quaternius/interior",
+   "source": "Fork.obj",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "furniture_q/quaternius_interior__Houseplant_1.vox",
+   "category": "furniture_q",
+   "tags": [],
+   "size_m": [
+    0.38,
+    0.35,
+    0.36
+   ],
+   "voxels": 34,
+   "pack": "quaternius/interior",
+   "source": "Houseplant_1.obj",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "furniture_q/quaternius_interior__Houseplant_2.vox",
+   "category": "furniture_q",
+   "tags": [],
+   "size_m": [
+    0.13,
+    0.13,
+    0.19
+   ],
+   "voxels": 8,
+   "pack": "quaternius/interior",
+   "source": "Houseplant_2.obj",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "furniture_q/quaternius_interior__Houseplant_3.vox",
+   "category": "furniture_q",
+   "tags": [],
+   "size_m": [
+    0.17,
+    0.17,
+    0.42
+   ],
+   "voxels": 20,
+   "pack": "quaternius/interior",
+   "source": "Houseplant_3.obj",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "furniture_q/quaternius_interior__Houseplant_4.vox",
+   "category": "furniture_q",
+   "tags": [],
+   "size_m": [
+    0.17,
+    0.17,
+    0.46
+   ],
+   "voxels": 19,
+   "pack": "quaternius/interior",
+   "source": "Houseplant_4.obj",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "furniture_q/quaternius_interior__Houseplant_5.vox",
+   "category": "furniture_q",
+   "tags": [],
+   "size_m": [
+    0.26,
+    0.26,
+    0.21
+   ],
+   "voxels": 23,
+   "pack": "quaternius/interior",
+   "source": "Houseplant_5.obj",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "furniture_q/quaternius_interior__Houseplant_6.vox",
+   "category": "furniture_q",
+   "tags": [],
+   "size_m": [
+    0.52,
+    0.53,
+    0.48
+   ],
+   "voxels": 72,
+   "pack": "quaternius/interior",
+   "source": "Houseplant_6.obj",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "furniture_q/quaternius_interior__Houseplant_7.vox",
+   "category": "furniture_q",
+   "tags": [],
+   "size_m": [
+    0.58,
+    0.61,
+    0.44
+   ],
+   "voxels": 91,
+   "pack": "quaternius/interior",
+   "source": "Houseplant_7.obj",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "furniture_q/quaternius_interior__Houseplant_8.vox",
+   "category": "furniture_q",
+   "tags": [],
+   "size_m": [
+    0.26,
+    0.26,
+    0.78
+   ],
+   "voxels": 43,
+   "pack": "quaternius/interior",
+   "source": "Houseplant_8.obj",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "furniture_q/quaternius_interior__Kitchen_1Drawers.vox",
+   "category": "furniture_q",
+   "tags": [],
+   "size_m": [
+    0.51,
+    0.56,
+    0.81
+   ],
+   "voxels": 322,
+   "pack": "quaternius/interior",
+   "source": "Kitchen_1Drawers.obj",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "furniture_q/quaternius_interior__Kitchen_2Drawers.vox",
+   "category": "furniture_q",
+   "tags": [],
+   "size_m": [
+    0.51,
+    0.56,
+    0.81
+   ],
+   "voxels": 323,
+   "pack": "quaternius/interior",
+   "source": "Kitchen_2Drawers.obj",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "furniture_q/quaternius_interior__Kitchen_3Drawers.vox",
+   "category": "furniture_q",
+   "tags": [],
+   "size_m": [
+    0.51,
+    0.56,
+    0.81
+   ],
+   "voxels": 323,
+   "pack": "quaternius/interior",
+   "source": "Kitchen_3Drawers.obj",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "furniture_q/quaternius_interior__Kitchen_Cabinet1.vox",
+   "category": "furniture_q",
+   "tags": [],
+   "size_m": [
+    0.51,
+    0.54,
+    0.78
+   ],
+   "voxels": 286,
+   "pack": "quaternius/interior",
+   "source": "Kitchen_Cabinet1.obj",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "furniture_q/quaternius_interior__Kitchen_Cabinet2.vox",
+   "category": "furniture_q",
+   "tags": [],
+   "size_m": [
+    0.51,
+    0.54,
+    0.78
+   ],
+   "voxels": 284,
+   "pack": "quaternius/interior",
+   "source": "Kitchen_Cabinet2.obj",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "furniture_q/quaternius_interior__Kitchen_CabinetSmall.vox",
+   "category": "furniture_q",
+   "tags": [],
+   "size_m": [
+    0.43,
+    0.54,
+    0.47
+   ],
+   "voxels": 150,
+   "pack": "quaternius/interior",
+   "source": "Kitchen_CabinetSmall.obj",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "furniture_q/quaternius_interior__Kitchen_Fridge.vox",
+   "category": "furniture_q",
+   "tags": [],
+   "size_m": [
+    0.65,
+    0.65,
+    1.65
+   ],
+   "voxels": 833,
+   "pack": "quaternius/interior",
+   "source": "Kitchen_Fridge.obj",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "furniture_q/quaternius_interior__Kitchen_Oven.vox",
+   "category": "furniture_q",
+   "tags": [],
+   "size_m": [
+    0.51,
+    0.56,
+    0.81
+   ],
+   "voxels": 294,
+   "pack": "quaternius/interior",
+   "source": "Kitchen_Oven.obj",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "furniture_q/quaternius_interior__Kitchen_Oven_Large.vox",
+   "category": "furniture_q",
+   "tags": [],
+   "size_m": [
+    0.59,
+    0.54,
+    0.8
+   ],
+   "voxels": 282,
+   "pack": "quaternius/interior",
+   "source": "Kitchen_Oven_Large.obj",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "furniture_q/quaternius_interior__Kitchen_Sink.vox",
+   "category": "furniture_q",
+   "tags": [],
+   "size_m": [
+    0.51,
+    0.56,
+    0.96
+   ],
+   "voxels": 319,
+   "pack": "quaternius/interior",
+   "source": "Kitchen_Sink.obj",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "furniture_q/quaternius_interior__Knife.vox",
+   "category": "furniture_q",
+   "tags": [],
+   "size_m": [
+    0.02,
+    0.21,
+    0.0
+   ],
+   "voxels": 3,
+   "pack": "quaternius/interior",
+   "source": "Knife.obj",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "furniture_q/quaternius_interior__Light_Ceiling1.vox",
+   "category": "furniture_q",
+   "tags": [],
+   "size_m": [
+    0.22,
+    0.22,
+    0.41
+   ],
+   "voxels": 18,
+   "pack": "quaternius/interior",
+   "source": "Light_Ceiling1.obj",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "furniture_q/quaternius_interior__Light_Ceiling2.vox",
+   "category": "furniture_q",
+   "tags": [],
+   "size_m": [
+    0.18,
+    0.18,
+    0.51
+   ],
+   "voxels": 18,
+   "pack": "quaternius/interior",
+   "source": "Light_Ceiling2.obj",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "furniture_q/quaternius_interior__Light_Ceiling3.vox",
+   "category": "furniture_q",
+   "tags": [],
+   "size_m": [
+    0.27,
+    0.27,
+    0.34
+   ],
+   "voxels": 29,
+   "pack": "quaternius/interior",
+   "source": "Light_Ceiling3.obj",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "furniture_q/quaternius_interior__Light_Ceiling4.vox",
+   "category": "furniture_q",
+   "tags": [],
+   "size_m": [
+    0.39,
+    0.39,
+    0.65
+   ],
+   "voxels": 54,
+   "pack": "quaternius/interior",
+   "source": "Light_Ceiling4.obj",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "furniture_q/quaternius_interior__Light_Ceiling5.vox",
+   "category": "furniture_q",
+   "tags": [],
+   "size_m": [
+    0.27,
+    0.28,
+    0.07
+   ],
+   "voxels": 9,
+   "pack": "quaternius/interior",
+   "source": "Light_Ceiling5.obj",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "furniture_q/quaternius_interior__Light_Ceiling6.vox",
+   "category": "furniture_q",
+   "tags": [],
+   "size_m": [
+    0.27,
+    0.28,
+    0.06
+   ],
+   "voxels": 9,
+   "pack": "quaternius/interior",
+   "source": "Light_Ceiling6.obj",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "furniture_q/quaternius_interior__Light_CeilingSingle.vox",
+   "category": "furniture_q",
+   "tags": [],
+   "size_m": [
+    0.13,
+    0.14,
+    0.24
+   ],
+   "voxels": 11,
+   "pack": "quaternius/interior",
+   "source": "Light_CeilingSingle.obj",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "furniture_q/quaternius_interior__Light_Chandelier.vox",
+   "category": "furniture_q",
+   "tags": [],
+   "size_m": [
+    0.41,
+    0.41,
+    0.26
+   ],
+   "voxels": 43,
+   "pack": "quaternius/interior",
+   "source": "Light_Chandelier.obj",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "furniture_q/quaternius_interior__Light_Cube.vox",
+   "category": "furniture_q",
+   "tags": [],
+   "size_m": [
+    0.28,
+    0.28,
+    0.52
+   ],
+   "voxels": 32,
+   "pack": "quaternius/interior",
+   "source": "Light_Cube.obj",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "furniture_q/quaternius_interior__Light_Cube2.vox",
+   "category": "furniture_q",
+   "tags": [],
+   "size_m": [
+    0.28,
+    0.32,
+    0.46
+   ],
+   "voxels": 27,
+   "pack": "quaternius/interior",
+   "source": "Light_Cube2.obj",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "furniture_q/quaternius_interior__Light_Desk.vox",
+   "category": "furniture_q",
+   "tags": [],
+   "size_m": [
+    0.13,
+    0.23,
+    0.29
+   ],
+   "voxels": 12,
+   "pack": "quaternius/interior",
+   "source": "Light_Desk.obj",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "furniture_q/quaternius_interior__Light_Floor1.vox",
+   "category": "furniture_q",
+   "tags": [],
+   "size_m": [
+    0.14,
+    0.15,
+    0.8
+   ],
+   "voxels": 18,
+   "pack": "quaternius/interior",
+   "source": "Light_Floor1.obj",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "furniture_q/quaternius_interior__Light_Floor2.vox",
+   "category": "furniture_q",
+   "tags": [],
+   "size_m": [
+    0.16,
+    0.16,
+    0.38
+   ],
+   "voxels": 16,
+   "pack": "quaternius/interior",
+   "source": "Light_Floor2.obj",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "furniture_q/quaternius_interior__Light_Floor3.vox",
+   "category": "furniture_q",
+   "tags": [],
+   "size_m": [
+    0.2,
+    0.21,
+    0.45
+   ],
+   "voxels": 23,
+   "pack": "quaternius/interior",
+   "source": "Light_Floor3.obj",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "furniture_q/quaternius_interior__Light_Floor4.vox",
+   "category": "furniture_q",
+   "tags": [],
+   "size_m": [
+    0.18,
+    0.18,
+    0.38
+   ],
+   "voxels": 13,
+   "pack": "quaternius/interior",
+   "source": "Light_Floor4.obj",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "furniture_q/quaternius_interior__Light_Icosahedron.vox",
+   "category": "furniture_q",
+   "tags": [],
+   "size_m": [
+    0.25,
+    0.24,
+    0.44
+   ],
+   "voxels": 31,
+   "pack": "quaternius/interior",
+   "source": "Light_Icosahedron.obj",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "furniture_q/quaternius_interior__Light_Icosahedron2.vox",
+   "category": "furniture_q",
+   "tags": [],
+   "size_m": [
+    0.81,
+    0.25,
+    0.44
+   ],
+   "voxels": 91,
+   "pack": "quaternius/interior",
+   "source": "Light_Icosahedron2.obj",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "furniture_q/quaternius_interior__Light_Small.vox",
+   "category": "furniture_q",
+   "tags": [],
+   "size_m": [
+    0.08,
+    0.08,
+    0.05
+   ],
+   "voxels": 1,
+   "pack": "quaternius/interior",
+   "source": "Light_Small.obj",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "furniture_q/quaternius_interior__Light_Stand1.vox",
+   "category": "furniture_q",
+   "tags": [],
+   "size_m": [
+    0.39,
+    0.41,
+    1.5
+   ],
+   "voxels": 121,
+   "pack": "quaternius/interior",
+   "source": "Light_Stand1.obj",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "furniture_q/quaternius_interior__Light_Stand2.vox",
+   "category": "furniture_q",
+   "tags": [],
+   "size_m": [
+    0.34,
+    0.34,
+    1.47
+   ],
+   "voxels": 81,
+   "pack": "quaternius/interior",
+   "source": "Light_Stand2.obj",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "furniture_q/quaternius_interior__NightStand_1.vox",
+   "category": "furniture_q",
+   "tags": [],
+   "size_m": [
+    0.48,
+    0.48,
+    0.41
+   ],
+   "voxels": 83,
+   "pack": "quaternius/interior",
+   "source": "NightStand_1.obj",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "furniture_q/quaternius_interior__NightStand_2.vox",
+   "category": "furniture_q",
+   "tags": [],
+   "size_m": [
+    0.48,
+    0.48,
+    0.47
+   ],
+   "voxels": 83,
+   "pack": "quaternius/interior",
+   "source": "NightStand_2.obj",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "furniture_q/quaternius_interior__NightStand_3.vox",
+   "category": "furniture_q",
+   "tags": [],
+   "size_m": [
+    0.48,
+    0.48,
+    0.41
+   ],
+   "voxels": 125,
+   "pack": "quaternius/interior",
+   "source": "NightStand_3.obj",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "furniture_q/quaternius_interior__Plate_1.vox",
+   "category": "furniture_q",
+   "tags": [],
+   "size_m": [
+    0.19,
+    0.2,
+    0.02
+   ],
+   "voxels": 4,
+   "pack": "quaternius/interior",
+   "source": "Plate_1.obj",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "furniture_q/quaternius_interior__Plate_2.vox",
+   "category": "furniture_q",
+   "tags": [],
+   "size_m": [
+    0.18,
+    0.18,
+    0.01
+   ],
+   "voxels": 4,
+   "pack": "quaternius/interior",
+   "source": "Plate_2.obj",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "furniture_q/quaternius_interior__Plate_3.vox",
+   "category": "furniture_q",
+   "tags": [],
+   "size_m": [
+    0.19,
+    0.2,
+    0.02
+   ],
+   "voxels": 4,
+   "pack": "quaternius/interior",
+   "source": "Plate_3.obj",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "furniture_q/quaternius_interior__Shelf_1.vox",
+   "category": "furniture_q",
+   "tags": [],
+   "size_m": [
+    0.35,
+    0.33,
+    1.58
+   ],
+   "voxels": 168,
+   "pack": "quaternius/interior",
+   "source": "Shelf_1.obj",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "furniture_q/quaternius_interior__Shelf_2.vox",
+   "category": "furniture_q",
+   "tags": [],
+   "size_m": [
+    0.56,
+    0.38,
+    2.22
+   ],
+   "voxels": 344,
+   "pack": "quaternius/interior",
+   "source": "Shelf_2.obj",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "furniture_q/quaternius_interior__Shelf_Large.vox",
+   "category": "furniture_q",
+   "tags": [],
+   "size_m": [
+    1.69,
+    0.38,
+    2.22
+   ],
+   "voxels": 672,
+   "pack": "quaternius/interior",
+   "source": "Shelf_Large.obj",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "furniture_q/quaternius_interior__Shelf_Small1.vox",
+   "category": "furniture_q",
+   "tags": [],
+   "size_m": [
+    0.97,
+    0.28,
+    0.29
+   ],
+   "voxels": 90,
+   "pack": "quaternius/interior",
+   "source": "Shelf_Small1.obj",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "furniture_q/quaternius_interior__Shelf_Small2.vox",
+   "category": "furniture_q",
+   "tags": [],
+   "size_m": [
+    0.52,
+    0.28,
+    0.19
+   ],
+   "voxels": 36,
+   "pack": "quaternius/interior",
+   "source": "Shelf_Small2.obj",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "furniture_q/quaternius_interior__Shelf_Small3.vox",
+   "category": "furniture_q",
+   "tags": [],
+   "size_m": [
+    0.52,
+    0.28,
+    0.19
+   ],
+   "voxels": 36,
+   "pack": "quaternius/interior",
+   "source": "Shelf_Small3.obj",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "furniture_q/quaternius_interior__Spoon.vox",
+   "category": "furniture_q",
+   "tags": [],
+   "size_m": [
+    0.04,
+    0.2,
+    0.01
+   ],
+   "voxels": 3,
+   "pack": "quaternius/interior",
+   "source": "Spoon.obj",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "furniture_q/quaternius_interior__Stool.vox",
+   "category": "furniture_q",
+   "tags": [],
+   "size_m": [
+    0.34,
+    0.36,
+    0.69
+   ],
+   "voxels": 59,
+   "pack": "quaternius/interior",
+   "source": "Stool.obj",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "furniture_q/quaternius_interior__Table_RoundLarge.vox",
+   "category": "furniture_q",
+   "tags": [],
+   "size_m": [
+    1.86,
+    0.97,
+    0.56
+   ],
+   "voxels": 325,
+   "pack": "quaternius/interior",
+   "source": "Table_RoundLarge.obj",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "furniture_q/quaternius_interior__Table_RoundSmall.vox",
+   "category": "furniture_q",
+   "tags": [],
+   "size_m": [
+    0.97,
+    0.97,
+    0.57
+   ],
+   "voxels": 163,
+   "pack": "quaternius/interior",
+   "source": "Table_RoundSmall.obj",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "furniture_q/quaternius_interior__Table_RoundSmall2.vox",
+   "category": "furniture_q",
+   "tags": [],
+   "size_m": [
+    0.97,
+    0.97,
+    0.6
+   ],
+   "voxels": 253,
+   "pack": "quaternius/interior",
+   "source": "Table_RoundSmall2.obj",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "furniture_q/quaternius_interior__Trashcan_Cylindric.vox",
+   "category": "furniture_q",
+   "tags": [],
+   "size_m": [
+    0.38,
+    0.38,
+    0.54
+   ],
+   "voxels": 76,
+   "pack": "quaternius/interior",
+   "source": "Trashcan_Cylindric.obj",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "furniture_q/quaternius_interior__Trashcan_Green.vox",
+   "category": "furniture_q",
+   "tags": [],
+   "size_m": [
+    0.61,
+    0.8,
+    1.11
+   ],
+   "voxels": 417,
+   "pack": "quaternius/interior",
+   "source": "Trashcan_Green.obj",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "furniture_q/quaternius_interior__Trashcan_Large.vox",
+   "category": "furniture_q",
+   "tags": [],
+   "size_m": [
+    0.61,
+    0.61,
+    0.92
+   ],
+   "voxels": 299,
+   "pack": "quaternius/interior",
+   "source": "Trashcan_Large.obj",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "furniture_q/quaternius_interior__Trashcan_Small1.vox",
+   "category": "furniture_q",
+   "tags": [],
+   "size_m": [
+    0.25,
+    0.15,
+    0.36
+   ],
+   "voxels": 24,
+   "pack": "quaternius/interior",
+   "source": "Trashcan_Small1.obj",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "furniture_q/quaternius_interior__Trashcan_Small2.vox",
+   "category": "furniture_q",
+   "tags": [],
+   "size_m": [
+    0.23,
+    0.21,
+    0.28
+   ],
+   "voxels": 22,
+   "pack": "quaternius/interior",
+   "source": "Trashcan_Small2.obj",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "furniture_q/quaternius_interior__Window_Large1.vox",
+   "category": "furniture_q",
+   "tags": [],
+   "size_m": [
+    0.92,
+    0.07,
+    0.85
+   ],
+   "voxels": 90,
+   "pack": "quaternius/interior",
+   "source": "Window_Large1.obj",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "furniture_q/quaternius_interior__Window_Large2.vox",
+   "category": "furniture_q",
+   "tags": [],
+   "size_m": [
+    0.92,
+    0.07,
+    0.85
+   ],
+   "voxels": 90,
+   "pack": "quaternius/interior",
+   "source": "Window_Large2.obj",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "furniture_q/quaternius_interior__Window_Round1.vox",
+   "category": "furniture_q",
+   "tags": [],
+   "size_m": [
+    0.45,
+    0.06,
+    0.77
+   ],
+   "voxels": 39,
+   "pack": "quaternius/interior",
+   "source": "Window_Round1.obj",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "furniture_q/quaternius_interior__Window_Round2.vox",
+   "category": "furniture_q",
+   "tags": [],
+   "size_m": [
+    0.45,
+    0.06,
+    0.77
+   ],
+   "voxels": 39,
+   "pack": "quaternius/interior",
+   "source": "Window_Round2.obj",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "furniture_q/quaternius_interior__Window_Round3.vox",
+   "category": "furniture_q",
+   "tags": [],
+   "size_m": [
+    0.45,
+    0.06,
+    0.77
+   ],
+   "voxels": 39,
+   "pack": "quaternius/interior",
+   "source": "Window_Round3.obj",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "furniture_q/quaternius_interior__Window_Small1.vox",
+   "category": "furniture_q",
+   "tags": [],
+   "size_m": [
+    0.46,
+    0.07,
+    0.62
+   ],
+   "voxels": 35,
+   "pack": "quaternius/interior",
+   "source": "Window_Small1.obj",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "furniture_q/quaternius_interior__Window_Small2.vox",
+   "category": "furniture_q",
+   "tags": [],
+   "size_m": [
+    0.46,
+    0.07,
+    0.62
+   ],
+   "voxels": 35,
+   "pack": "quaternius/interior",
+   "source": "Window_Small2.obj",
+   "license": "CC0 1.0"
+  },
+  {
+   "file": "furniture_q/quaternius_interior__Window_Small3.vox",
+   "category": "furniture_q",
+   "tags": [],
+   "size_m": [
+    0.46,
+    0.07,
+    0.62
+   ],
+   "voxels": 35,
+   "pack": "quaternius/interior",
+   "source": "Window_Small3.obj",
+   "license": "CC0 1.0"
+  }
+ ]
+}

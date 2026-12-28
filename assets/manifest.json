@@ -1,0 +1,897 @@
+{
+ "_note": "CC0 packs converted to Teardown voxels by gen/voxelize.py into assets/library/. Licences checked 2026-12-01 on each pack page and in each zip's License.txt.",
+ "packs": {
+  "kenney/car-kit": {
+   "author": "Kenney (kenney.nl)",
+   "url": "https://kenney.nl/assets/car-kit",
+   "license": "CC0 1.0"
+  },
+  "kenney/city-kit-roads": {
+   "author": "Kenney (kenney.nl)",
+   "url": "https://kenney.nl/assets/city-kit-roads",
+   "license": "CC0 1.0"
+  },
+  "kenney/city-kit-industrial": {
+   "author": "Kenney (kenney.nl)",
+   "url": "https://kenney.nl/assets/city-kit-industrial",
+   "license": "CC0 1.0"
+  },
+  "kenney/city-kit-commercial": {
+   "author": "Kenney (kenney.nl)",
+   "url": "https://kenney.nl/assets/city-kit-commercial",
+   "license": "CC0 1.0"
+  },
+  "kenney/retro-urban-kit": {
+   "author": "Kenney (kenney.nl)",
+   "url": "https://kenney.nl/assets/retro-urban-kit",
+   "license": "CC0 1.0"
+  },
+  "kenney/survival-kit": {
+   "author": "Kenney (kenney.nl)",
+   "url": "https://kenney.nl/assets/survival-kit",
+   "license": "CC0 1.0"
+  },
+  "kenney/nature-kit": {
+   "author": "Kenney (kenney.nl)",
+   "url": "https://kenney.nl/assets/nature-kit",
+   "license": "CC0 1.0"
+  },
+  "kenney/furniture-kit": {
+   "author": "Kenney (kenney.nl)",
+   "url": "https://kenney.nl/assets/furniture-kit",
+   "license": "CC0 1.0"
+  },
+  "quaternius/downtown": {
+   "author": "Quaternius (quaternius.com)",
+   "url": "https://quaternius.itch.io/downtown-city-megakit",
+   "license": "CC0 1.0"
+  },
+  "quaternius/street": {
+   "author": "Quaternius (quaternius.com)",
+   "license": "CC0 1.0",
+   "url": "https://opengameart.org/content/lowpoly-modular-street-pack"
+  },
+  "quaternius/transport": {
+   "author": "Quaternius (quaternius.com)",
+   "license": "CC0 1.0",
+   "url": "https://opengameart.org/content/lowpoly-public-transport"
+  },
+  "quaternius/cars": {
+   "author": "Quaternius (quaternius.com)",
+   "license": "CC0 1.0",
+   "url": "https://opengameart.org/content/lowpoly-cars"
+  },
+  "quaternius/interior": {
+   "author": "Quaternius (quaternius.com)",
+   "license": "CC0 1.0",
+   "url": "https://opengameart.org/content/lowpoly-house-interior-pack"
+  }
+ },
+ "items": [
+  {
+   "pack": "kenney/retro-urban-kit",
+   "src": "_downloads/kenney/x/retro-urban-kit/Models/GLB format/detail-light-traffic.glb",
+   "category": "traffic_light",
+   "size": 4.6,
+   "mat": "metal"
+  },
+  {
+   "pack": "kenney/retro-urban-kit",
+   "src": "_downloads/kenney/x/retro-urban-kit/Models/GLB format/detail-light-single.glb",
+   "category": "street_light",
+   "size": 6.0,
+   "mat": "metal"
+  },
+  {
+   "pack": "kenney/retro-urban-kit",
+   "src": "_downloads/kenney/x/retro-urban-kit/Models/GLB format/detail-light-double.glb",
+   "category": "street_light",
+   "size": 6.0,
+   "mat": "metal"
+  },
+  {
+   "pack": "kenney/city-kit-roads",
+   "src": "_downloads/kenney/x/city-kit-roads/Models/GLB format/light-curved.glb",
+   "category": "street_light",
+   "size": 7.5,
+   "mat": "metal"
+  },
+  {
+   "pack": "kenney/city-kit-roads",
+   "src": "_downloads/kenney/x/city-kit-roads/Models/GLB format/light-square.glb",
+   "category": "street_light",
+   "size": 7.5,
+   "mat": "metal"
+  },
+  {
+   "pack": "kenney/retro-urban-kit",
+   "src": "_downloads/kenney/x/retro-urban-kit/Models/GLB format/detail-bench.glb",
+   "category": "bench",
+   "size": 1.8,
+   "fit": "length",
+   "mat": "wood"
+  },
+  {
+   "pack": "kenney/retro-urban-kit",
+   "src": "_downloads/kenney/x/retro-urban-kit/Models/GLB format/detail-dumpster-closed.glb",
+   "category": "dumpster",
+   "size": 2.0,
+   "fit": "length",
+   "mat": "metal"
+  },
+  {
+   "pack": "kenney/retro-urban-kit",
+   "src": "_downloads/kenney/x/retro-urban-kit/Models/GLB format/detail-dumpster-open.glb",
+   "category": "dumpster",
+   "size": 2.0,
+   "fit": "length",
+   "mat": "metal"
+  },
+  {
+   "pack": "kenney/city-kit-roads",
+   "src": "_downloads/kenney/x/city-kit-roads/Models/GLB format/dumpster.glb",
+   "category": "dumpster",
+   "size": 2.0,
+   "fit": "length",
+   "mat": "metal"
+  },
+  {
+   "pack": "kenney/city-kit-roads",
+   "src": "_downloads/kenney/x/city-kit-roads/Models/GLB format/construction-barrier.glb",
+   "category": "construction",
+   "size": 2.0,
+   "fit": "length",
+   "mat": "plastic"
+  },
+  {
+   "pack": "kenney/city-kit-roads",
+   "src": "_downloads/kenney/x/city-kit-roads/Models/GLB format/construction-cone.glb",
+   "category": "cone",
+   "size": 0.7,
+   "mat": "plastic"
+  },
+  {
+   "pack": "kenney/city-kit-roads",
+   "src": "_downloads/kenney/x/city-kit-roads/Models/GLB format/construction-fence.glb",
+   "category": "construction",
+   "size": 3.0,
+   "fit": "length",
+   "mat": "metal",
+   "fill": false
+  },
+  {
+   "pack": "kenney/city-kit-roads",
+   "src": "_downloads/kenney/x/city-kit-roads/Models/GLB format/construction-light.glb",
+   "category": "construction",
+   "size": 1.6,
+   "mat": "metal"
+  },
+  {
+   "pack": "kenney/retro-urban-kit",
+   "src": "_downloads/kenney/x/retro-urban-kit/Models/GLB format/detail-barrier-strong-type-a.glb",
+   "category": "barrier",
+   "size": 2.0,
+   "fit": "length",
+   "mat": "masonry"
+  },
+  {
+   "pack": "kenney/retro-urban-kit",
+   "src": "_downloads/kenney/x/retro-urban-kit/Models/GLB format/detail-barrier-strong-type-b.glb",
+   "category": "barrier",
+   "size": 2.0,
+   "fit": "length",
+   "mat": "masonry"
+  },
+  {
+   "pack": "kenney/retro-urban-kit",
+   "src": "_downloads/kenney/x/retro-urban-kit/Models/GLB format/detail-barrier-strong-damaged.glb",
+   "category": "war_barrier",
+   "size": 2.0,
+   "fit": "length",
+   "mat": "masonry"
+  },
+  {
+   "pack": "kenney/retro-urban-kit",
+   "src": "_downloads/kenney/x/retro-urban-kit/Models/GLB format/scaffolding-structure.glb",
+   "category": "scaffolding",
+   "size": 3.2,
+   "mat": "metal",
+   "fill": false
+  },
+  {
+   "pack": "kenney/retro-urban-kit",
+   "src": "_downloads/kenney/x/retro-urban-kit/Models/GLB format/pallet.glb",
+   "category": "pallet",
+   "size": 1.2,
+   "fit": "length",
+   "mat": "wood"
+  },
+  {
+   "pack": "quaternius/downtown",
+   "src": "_downloads/quaternius/x/downtown/Exports/glTF (Godot)/Prop_Bollard.gltf",
+   "category": "bollard",
+   "mat": "metal"
+  },
+  {
+   "pack": "quaternius/downtown",
+   "src": "_downloads/quaternius/x/downtown/Exports/glTF (Godot)/Prop_Planter_Single.gltf",
+   "category": "planter",
+   "mat": "masonry"
+  },
+  {
+   "pack": "quaternius/downtown",
+   "src": "_downloads/quaternius/x/downtown/Exports/glTF (Godot)/Prop_ACUnit.gltf",
+   "category": "roof_ac",
+   "mat": "metal"
+  },
+  {
+   "pack": "kenney/city-kit-industrial",
+   "src": "_downloads/kenney/x/city-kit-industrial/Models/GLB format/detail-tank.glb",
+   "category": "roof_tank",
+   "size": 3.5,
+   "mat": "metal"
+  },
+  {
+   "pack": "kenney/city-kit-industrial",
+   "src": "_downloads/kenney/x/city-kit-industrial/Models/GLB format/water-tower.glb",
+   "category": "roof_tower",
+   "size": 9.0,
+   "mat": "wood"
+  },
+  {
+   "pack": "kenney/city-kit-industrial",
+   "src": "_downloads/kenney/x/city-kit-industrial/Models/GLB format/chimney-small.glb",
+   "category": "roof_chimney",
+   "size": 2.5,
+   "mat": "masonry"
+  },
+  {
+   "pack": "kenney/city-kit-industrial",
+   "src": "_downloads/kenney/x/city-kit-industrial/Models/GLB format/chimney-medium.glb",
+   "category": "roof_chimney",
+   "size": 3.5,
+   "mat": "masonry"
+  },
+  {
+   "pack": "kenney/city-kit-industrial",
+   "src": "_downloads/kenney/x/city-kit-industrial/Models/GLB format/solar-panel-landscape.glb",
+   "category": "roof_solar",
+   "size": 2.0,
+   "fit": "length",
+   "mat": "metal"
+  },
+  {
+   "pack": "quaternius/downtown",
+   "src": "_downloads/quaternius/x/downtown/Exports/glTF (Godot)/Cornice_Brick_Center.gltf",
+   "category": "cornice_brick",
+   "mat": "masonry"
+  },
+  {
+   "pack": "quaternius/downtown",
+   "src": "_downloads/quaternius/x/downtown/Exports/glTF (Godot)/Cornice_Metal_Center.gltf",
+   "category": "cornice_metal",
+   "mat": "metal"
+  },
+  {
+   "pack": "quaternius/downtown",
+   "src": "_downloads/quaternius/x/downtown/Exports/glTF (Godot)/Cornice_Trim_Center.gltf",
+   "category": "cornice_trim",
+   "mat": "masonry"
+  },
+  {
+   "pack": "kenney/retro-urban-kit",
+   "src": "_downloads/kenney/x/retro-urban-kit/Models/GLB format/detail-awning-small.glb",
+   "category": "awning",
+   "size": 2.2,
+   "fit": "length",
+   "mat": "plastic"
+  },
+  {
+   "pack": "kenney/retro-urban-kit",
+   "src": "_downloads/kenney/x/retro-urban-kit/Models/GLB format/detail-awning-wide.glb",
+   "category": "awning",
+   "size": 4.0,
+   "fit": "length",
+   "mat": "plastic"
+  },
+  {
+   "pack": "kenney/city-kit-commercial",
+   "src": "_downloads/kenney/x/city-kit-commercial/Models/GLB format/detail-awning.glb",
+   "category": "awning",
+   "size": 2.5,
+   "fit": "length",
+   "mat": "plastic"
+  },
+  {
+   "pack": "kenney/city-kit-commercial",
+   "src": "_downloads/kenney/x/city-kit-commercial/Models/GLB format/detail-awning-wide.glb",
+   "category": "awning",
+   "size": 5.0,
+   "fit": "length",
+   "mat": "plastic"
+  },
+  {
+   "pack": "kenney/retro-urban-kit",
+   "src": "_downloads/kenney/x/retro-urban-kit/Models/GLB format/balcony-type-a.glb",
+   "category": "fire_escape",
+   "size": 3.0,
+   "fit": "length",
+   "mat": "metal",
+   "fill": false
+  },
+  {
+   "pack": "kenney/retro-urban-kit",
+   "src": "_downloads/kenney/x/retro-urban-kit/Models/GLB format/balcony-ladder-top.glb",
+   "category": "fire_escape_ladder",
+   "size": 3.0,
+   "fit": "length",
+   "mat": "metal",
+   "fill": false
+  },
+  {
+   "pack": "kenney/car-kit",
+   "src": "_downloads/kenney/x/car-kit/Models/GLB format/sedan.glb",
+   "category": "car",
+   "size": 4.7,
+   "fit": "length",
+   "mat": "metal"
+  },
+  {
+   "pack": "kenney/car-kit",
+   "src": "_downloads/kenney/x/car-kit/Models/GLB format/sedan-sports.glb",
+   "category": "car",
+   "size": 4.6,
+   "fit": "length",
+   "mat": "metal"
+  },
+  {
+   "pack": "kenney/car-kit",
+   "src": "_downloads/kenney/x/car-kit/Models/GLB format/hatchback-sports.glb",
+   "category": "car",
+   "size": 4.2,
+   "fit": "length",
+   "mat": "metal"
+  },
+  {
+   "pack": "kenney/car-kit",
+   "src": "_downloads/kenney/x/car-kit/Models/GLB format/suv.glb",
+   "category": "car",
+   "size": 4.9,
+   "fit": "length",
+   "mat": "metal"
+  },
+  {
+   "pack": "kenney/car-kit",
+   "src": "_downloads/kenney/x/car-kit/Models/GLB format/taxi.glb",
+   "category": "car",
+   "size": 4.8,
+   "fit": "length",
+   "mat": "metal"
+  },
+  {
+   "pack": "kenney/car-kit",
+   "src": "_downloads/kenney/x/car-kit/Models/GLB format/van.glb",
+   "category": "car",
+   "size": 5.3,
+   "fit": "length",
+   "mat": "metal"
+  },
+  {
+   "pack": "kenney/car-kit",
+   "src": "_downloads/kenney/x/car-kit/Models/GLB format/police.glb",
+   "category": "car",
+   "size": 4.9,
+   "fit": "length",
+   "mat": "metal"
+  },
+  {
+   "pack": "kenney/car-kit",
+   "src": "_downloads/kenney/x/car-kit/Models/GLB format/ambulance.glb",
+   "category": "car_big",
+   "size": 6.4,
+   "fit": "length",
+   "mat": "metal"
+  },
+  {
+   "pack": "kenney/car-kit",
+   "src": "_downloads/kenney/x/car-kit/Models/GLB format/delivery.glb",
+   "category": "car_big",
+   "size": 6.8,
+   "fit": "length",
+   "mat": "metal"
+  },
+  {
+   "pack": "kenney/car-kit",
+   "src": "_downloads/kenney/x/car-kit/Models/GLB format/truck.glb",
+   "category": "car_big",
+   "size": 7.8,
+   "fit": "length",
+   "mat": "metal"
+  },
+  {
+   "pack": "kenney/car-kit",
+   "src": "_downloads/kenney/x/car-kit/Models/GLB format/garbage-truck.glb",
+   "category": "car_big",
+   "size": 9.0,
+   "fit": "length",
+   "mat": "metal"
+  },
+  {
+   "pack": "kenney/car-kit",
+   "src": "_downloads/kenney/x/car-kit/Models/GLB format/firetruck.glb",
+   "category": "car_big",
+   "size": 10.0,
+   "fit": "length",
+   "mat": "metal"
+  },
+  {
+   "pack": "kenney/car-kit",
+   "src": "_downloads/kenney/x/car-kit/Models/GLB format/sedan.glb",
+   "name": "sedan_burnt",
+   "category": "wreck",
+   "size": 4.7,
+   "fit": "length",
+   "mat": "metal",
+   "darken": 0.32
+  },
+  {
+   "pack": "kenney/car-kit",
+   "src": "_downloads/kenney/x/car-kit/Models/GLB format/suv.glb",
+   "name": "suv_burnt",
+   "category": "wreck",
+   "size": 4.9,
+   "fit": "length",
+   "mat": "metal",
+   "darken": 0.3
+  },
+  {
+   "pack": "kenney/car-kit",
+   "src": "_downloads/kenney/x/car-kit/Models/GLB format/van.glb",
+   "name": "van_burnt",
+   "category": "wreck",
+   "size": 5.3,
+   "fit": "length",
+   "mat": "metal",
+   "darken": 0.34
+  },
+  {
+   "pack": "kenney/car-kit",
+   "src": "_downloads/kenney/x/car-kit/Models/GLB format/taxi.glb",
+   "name": "taxi_burnt",
+   "category": "wreck",
+   "size": 4.8,
+   "fit": "length",
+   "mat": "metal",
+   "darken": 0.36
+  },
+  {
+   "pack": "kenney/car-kit",
+   "src": "_downloads/kenney/x/car-kit/Models/GLB format/truck.glb",
+   "name": "truck_burnt",
+   "category": "wreck",
+   "size": 7.8,
+   "fit": "length",
+   "mat": "metal",
+   "darken": 0.3
+  },
+  {
+   "pack": "kenney/car-kit",
+   "src": "_downloads/kenney/x/car-kit/Models/GLB format/debris-*.glb",
+   "category": "war_debris",
+   "scale": 1.84,
+   "mat": "metal"
+  },
+  {
+   "pack": "kenney/survival-kit",
+   "src": "_downloads/kenney/x/survival-kit/Models/GLB format/barrel.glb",
+   "category": "barrel",
+   "size": 0.9,
+   "mat": "metal"
+  },
+  {
+   "pack": "kenney/survival-kit",
+   "src": "_downloads/kenney/x/survival-kit/Models/GLB format/barrel-open.glb",
+   "category": "barrel",
+   "size": 0.9,
+   "mat": "metal"
+  },
+  {
+   "pack": "kenney/survival-kit",
+   "src": "_downloads/kenney/x/survival-kit/Models/GLB format/box-large.glb",
+   "category": "crate",
+   "size": 1.0,
+   "mat": "wood"
+  },
+  {
+   "pack": "kenney/survival-kit",
+   "src": "_downloads/kenney/x/survival-kit/Models/GLB format/fence-fortified.glb",
+   "category": "war_barricade",
+   "size": 1.9,
+   "mat": "wood"
+  },
+  {
+   "pack": "kenney/survival-kit",
+   "src": "_downloads/kenney/x/survival-kit/Models/GLB format/metal-panel-screws.glb",
+   "category": "war_barricade",
+   "size": 2.0,
+   "mat": "metal"
+  },
+  {
+   "pack": "kenney/survival-kit",
+   "src": "_downloads/kenney/x/survival-kit/Models/GLB format/tent-canvas.glb",
+   "category": "war_camp",
+   "size": 2.2,
+   "mat": "plastic"
+  },
+  {
+   "pack": "kenney/nature-kit",
+   "src": "_downloads/kenney/x/nature-kit/Models/GLTF format/tree_default.glb",
+   "category": "tree",
+   "size": 7.0,
+   "mat": "foliage",
+   "hue": -55
+  },
+  {
+   "pack": "kenney/nature-kit",
+   "src": "_downloads/kenney/x/nature-kit/Models/GLTF format/tree_oak.glb",
+   "category": "tree",
+   "size": 8.0,
+   "mat": "foliage",
+   "hue": -55
+  },
+  {
+   "pack": "kenney/nature-kit",
+   "src": "_downloads/kenney/x/nature-kit/Models/GLTF format/tree_detailed.glb",
+   "category": "tree",
+   "size": 7.5,
+   "mat": "foliage",
+   "hue": -55
+  },
+  {
+   "pack": "kenney/nature-kit",
+   "src": "_downloads/kenney/x/nature-kit/Models/GLTF format/tree_fat.glb",
+   "category": "tree",
+   "size": 6.5,
+   "mat": "foliage",
+   "hue": -55
+  },
+  {
+   "pack": "kenney/nature-kit",
+   "src": "_downloads/kenney/x/nature-kit/Models/GLTF format/tree_default_fall.glb",
+   "category": "tree_fall",
+   "size": 7.0,
+   "mat": "foliage"
+  },
+  {
+   "pack": "kenney/nature-kit",
+   "src": "_downloads/kenney/x/nature-kit/Models/GLTF format/tree_oak_fall.glb",
+   "category": "tree_fall",
+   "size": 8.0,
+   "mat": "foliage"
+  },
+  {
+   "pack": "kenney/nature-kit",
+   "src": "_downloads/kenney/x/nature-kit/Models/GLTF format/plant_bushLarge.glb",
+   "category": "bush",
+   "size": 1.4,
+   "mat": "foliage",
+   "hue": -55
+  },
+  {
+   "pack": "kenney/furniture-kit",
+   "src": "_downloads/kenney/x/furniture-kit/Models/GLTF format/*.glb",
+   "category": "furniture",
+   "scale": 1.9,
+   "mat": "wood"
+  },
+  {
+   "pack": "quaternius/street",
+   "src": "_downloads/oga/x/lowpoly-modular-street-pack/Street Pack by @Quaternius/OBJ/Sign_NoParking.obj",
+   "category": "sign",
+   "size": 2.6,
+   "fit": "height",
+   "mat": "metal"
+  },
+  {
+   "pack": "quaternius/street",
+   "src": "_downloads/oga/x/lowpoly-modular-street-pack/Street Pack by @Quaternius/OBJ/Sign_Stop.obj",
+   "category": "sign",
+   "size": 2.6,
+   "fit": "height",
+   "mat": "metal"
+  },
+  {
+   "pack": "quaternius/street",
+   "src": "_downloads/oga/x/lowpoly-modular-street-pack/Street Pack by @Quaternius/OBJ/Sign_Triangle.obj",
+   "category": "sign",
+   "size": 2.6,
+   "fit": "height",
+   "mat": "metal"
+  },
+  {
+   "pack": "quaternius/street",
+   "src": "_downloads/oga/x/lowpoly-modular-street-pack/Street Pack by @Quaternius/OBJ/Streetlight_Single.obj",
+   "category": "street_light",
+   "size": 7.0,
+   "fit": "height",
+   "mat": "metal"
+  },
+  {
+   "pack": "quaternius/street",
+   "src": "_downloads/oga/x/lowpoly-modular-street-pack/Street Pack by @Quaternius/OBJ/Streetlight_Double.obj",
+   "category": "street_light",
+   "size": 7.0,
+   "fit": "height",
+   "mat": "metal"
+  },
+  {
+   "pack": "quaternius/street",
+   "src": "_downloads/oga/x/lowpoly-modular-street-pack/Street Pack by @Quaternius/OBJ/TrafficLight.obj",
+   "category": "traffic_light",
+   "size": 4.6,
+   "fit": "height",
+   "mat": "metal"
+  },
+  {
+   "pack": "quaternius/street",
+   "src": "_downloads/oga/x/lowpoly-modular-street-pack/Street Pack by @Quaternius/OBJ/TrafficLight_2.obj",
+   "category": "traffic_light",
+   "size": 4.6,
+   "fit": "height",
+   "mat": "metal"
+  },
+  {
+   "pack": "quaternius/transport",
+   "src": "_downloads/oga/x/lowpoly-public-transport/Public Transport/OBJ/Bus.obj",
+   "category": "bus",
+   "size": 11.0,
+   "fit": "length",
+   "mat": "metal",
+   "paint": [
+    196,
+    40,
+    36
+   ]
+  },
+  {
+   "pack": "quaternius/transport",
+   "src": "_downloads/oga/x/lowpoly-public-transport/Public Transport/OBJ/SchoolBus.obj",
+   "category": "bus",
+   "size": 10.5,
+   "fit": "length",
+   "mat": "metal",
+   "paint": [
+    236,
+    176,
+    22
+   ]
+  },
+  {
+   "pack": "quaternius/transport",
+   "src": "_downloads/oga/x/lowpoly-public-transport/Public Transport/OBJ/Bicycle.obj",
+   "category": "bike",
+   "size": 1.75,
+   "fit": "length",
+   "mat": "metal",
+   "paint": [
+    40,
+    110,
+    170
+   ]
+  },
+  {
+   "pack": "quaternius/transport",
+   "src": "_downloads/oga/x/lowpoly-public-transport/Public Transport/OBJ/SquareFrameBicycle.obj",
+   "category": "bike",
+   "size": 1.75,
+   "fit": "length",
+   "mat": "metal",
+   "paint": [
+    30,
+    30,
+    32
+   ]
+  },
+  {
+   "pack": "quaternius/transport",
+   "src": "_downloads/oga/x/lowpoly-public-transport/Public Transport/OBJ/TrafficSign1.obj",
+   "category": "sign",
+   "size": 2.6,
+   "fit": "height",
+   "mat": "metal"
+  },
+  {
+   "pack": "quaternius/transport",
+   "src": "_downloads/oga/x/lowpoly-public-transport/Public Transport/OBJ/TrafficSign2.obj",
+   "category": "sign",
+   "size": 2.6,
+   "fit": "height",
+   "mat": "metal"
+  },
+  {
+   "pack": "quaternius/transport",
+   "src": "_downloads/oga/x/lowpoly-public-transport/Public Transport/OBJ/TrafficSign3.obj",
+   "category": "sign",
+   "size": 2.6,
+   "fit": "height",
+   "mat": "metal"
+  },
+  {
+   "pack": "quaternius/cars",
+   "src": "_downloads/oga/x/lowpoly-cars/Car Pack/OBJ/BasicCar.obj",
+   "category": "car",
+   "size": 4.5,
+   "fit": "length",
+   "mat": "metal",
+   "paint": [
+    52,
+    94,
+    160
+   ]
+  },
+  {
+   "pack": "quaternius/cars",
+   "src": "_downloads/oga/x/lowpoly-cars/Car Pack/OBJ/CopCar.obj",
+   "category": "car",
+   "size": 4.8,
+   "fit": "length",
+   "mat": "metal",
+   "paint": [
+    230,
+    230,
+    232
+   ]
+  },
+  {
+   "pack": "quaternius/cars",
+   "src": "_downloads/oga/x/lowpoly-cars/Car Pack/OBJ/SimpleCarHigh.obj",
+   "category": "car",
+   "size": 4.6,
+   "fit": "length",
+   "mat": "metal",
+   "paint": [
+    120,
+    132,
+    70
+   ]
+  },
+  {
+   "pack": "quaternius/cars",
+   "src": "_downloads/oga/x/lowpoly-cars/Car Pack/OBJ/SimpleCarShort.obj",
+   "category": "car",
+   "size": 3.8,
+   "fit": "length",
+   "mat": "metal",
+   "paint": [
+    180,
+    60,
+    50
+   ]
+  },
+  {
+   "pack": "quaternius/cars",
+   "src": "_downloads/oga/x/lowpoly-cars/Car Pack/OBJ/Taxi.obj",
+   "category": "car",
+   "size": 4.7,
+   "fit": "length",
+   "mat": "metal",
+   "paint": [
+    238,
+    186,
+    28
+   ]
+  },
+  {
+   "pack": "quaternius/transport",
+   "src": "_downloads/oga/x/lowpoly-public-transport/Public Transport/OBJ/Bus.obj",
+   "name": "Bus_burnt",
+   "category": "wreck",
+   "size": 11.0,
+   "fit": "length",
+   "mat": "metal",
+   "darken": 0.33,
+   "paint": [
+    196,
+    40,
+    36
+   ]
+  },
+  {
+   "pack": "quaternius/transport",
+   "src": "_downloads/oga/x/lowpoly-public-transport/Public Transport/OBJ/SchoolBus.obj",
+   "name": "SchoolBus_burnt",
+   "category": "wreck",
+   "size": 10.5,
+   "fit": "length",
+   "mat": "metal",
+   "darken": 0.33,
+   "paint": [
+    236,
+    176,
+    22
+   ]
+  },
+  {
+   "pack": "quaternius/cars",
+   "src": "_downloads/oga/x/lowpoly-cars/Car Pack/OBJ/BasicCar.obj",
+   "name": "BasicCar_burnt",
+   "category": "wreck",
+   "size": 4.5,
+   "fit": "length",
+   "mat": "metal",
+   "darken": 0.33,
+   "paint": [
+    52,
+    94,
+    160
+   ]
+  },
+  {
+   "pack": "quaternius/cars",
+   "src": "_downloads/oga/x/lowpoly-cars/Car Pack/OBJ/CopCar.obj",
+   "name": "CopCar_burnt",
+   "category": "wreck",
+   "size": 4.8,
+   "fit": "length",
+   "mat": "metal",
+   "darken": 0.33,
+   "paint": [
+    230,
+    230,
+    232
+   ]
+  },
+  {
+   "pack": "quaternius/cars",
+   "src": "_downloads/oga/x/lowpoly-cars/Car Pack/OBJ/SimpleCarHigh.obj",
+   "name": "SimpleCarHigh_burnt",
+   "category": "wreck",
+   "size": 4.6,
+   "fit": "length",
+   "mat": "metal",
+   "darken": 0.33,
+   "paint": [
+    120,
+    132,
+    70
+   ]
+  },
+  {
+   "pack": "quaternius/cars",
+   "src": "_downloads/oga/x/lowpoly-cars/Car Pack/OBJ/SimpleCarShort.obj",
+   "name": "SimpleCarShort_burnt",
+   "category": "wreck",
+   "size": 3.8,
+   "fit": "length",
+   "mat": "metal",
+   "darken": 0.33,
+   "paint": [
+    180,
+    60,
+    50
+   ]
+  },
+  {
+   "pack": "quaternius/cars",
+   "src": "_downloads/oga/x/lowpoly-cars/Car Pack/OBJ/Taxi.obj",
+   "name": "Taxi_burnt",
+   "category": "wreck",
+   "size": 4.7,
+   "fit": "length",
+   "mat": "metal",
+   "darken": 0.33,
+   "paint": [
+    238,
+    186,
+    28
+   ]
+  },
+  {
+   "pack": "quaternius/interior",
+   "src": "_downloads/oga/x/lowpoly-house-interior-pack/Ultimate House Interior Pack - June 2020/OBJ/*.obj",
+   "category": "furniture_q",
+   "scale": 0.5,
+   "mat": "wood"
+  }
+ ]
+}

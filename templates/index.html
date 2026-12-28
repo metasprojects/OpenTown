@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ product.NAME }}</title>
+<link rel="stylesheet" href="/static/vendor/leaflet/leaflet.css">
+<link rel="stylesheet" href="/static/css/app.css?v={{ version }}">
+</head>
+<body>
+<header class="topbar">
+  <span class="wordmark">{{ product.NAME }}<span class="cursor" aria-hidden="true"></span></span>
+  <span class="byline">{{ product.TAGLINE }} · {{ product.STAGE }} · v{{ version }}</span>
+  <span class="spacer"></span>
+  <button class="linkish" id="aboutBtn" type="button">data and licences</button>
+  <button class="linkish" id="reportBtn" type="button">report a problem</button>
+  <span class="status" id="topStatus">idle</span>
+</header>
+
+<dialog id="about" class="sheet">
+  <h2>data and licences</h2>
+  <pre id="aboutText"></pre>
+  <button class="btn" type="button" data-close>close</button>
+</dialog>
+<dialog id="report" class="sheet">
+  <h2>report a problem</h2>
+  <p class="small">Write what you did and what went wrong. The tool packs that with its logs and the settings of your newest map into one file.
+    The file says which place the map shows. Your Windows user name is taken out. Nothing is sent by itself.</p>
+  <textarea id="reportText" rows="6" placeholder="what I did, what I expected, what happened"></textarea>
+  <div class="row"><button class="btn primary" type="button" id="reportMake">make the file</button><button class="btn" type="button" data-close>close</button></div>
+  <p class="note" id="reportMsg"></p>
+</dialog>
+<main>
+  <section id="map-pane">
+    <div id="search-box">
+      <input id="searchInput" type="search" autocomplete="off" placeholder="search a place and press enter">
+      <ul id="searchResults" hidden></ul>
+    </div>
+    <div id="map"></div>
+    <div id="legend" hidden></div>
+    <div id="map-hint">click the map to put the square there</div>
+  </section>
+
+  <aside id="controls">
+    <section class="panel term" id="job" hidden>
+      <div class="term-head"><span class="prompt">{{ product.FILE|lower }}:~$</span> <span id="jobKind"></span> <span id="jobStep"></span>
+        <button class="linkish" id="jobStop" type="button" hidden>stop</button>
+        <button class="linkish" id="jobHide" type="button" aria-label="Hide the job log">hide</button></div>
+      <pre id="jobLog"></pre>
+      <div id="jobResult"></div>
+    </section>
+
+    <section class="panel" id="setupCard" hidden>
+      <h2><span class="ix">(00)</span> setup</h2>
+      <p class="small">The tool reads the sizes of Teardown's own parts from <b>your</b> copy of the game (nothing of the game is
+        copied into the tool or the maps). Do this once.</p>
+      <div class="coords" id="setupFound"></div>
+      <label class="field">Teardown folder (leave empty to search Steam) <input id="setupPath" placeholder="D:\SteamLibrary\steamapps\common\Teardown"></label>
+      <button class="btn primary" id="setupScan" type="button">find my teardown</button>
+      <p class="note" id="setupMsg"></p>
+    </section>
+
+    <section class="panel" id="areaCard">
+      <h2><span class="ix">(01)</span> area and size</h2>
+      <div class="coords" id="coords">no spot picked yet</div>
+      <button class="btn primary" id="makeBtn" type="button" disabled>make this map for me</button>
+      <p class="muted small" id="makeNote">Search a place or click the map, then press this. It checks the data, picks a size that works, builds the map and puts it into Teardown. Everything below is for changing things yourself.</p>
+      <div class="lab">shape</div>
+      <div class="row">
+        <div class="seg" id="shapeSeg" role="radiogroup" aria-label="Map shape" style="flex:1">
+          <button type="button" data-m="square" role="radio" class="on">square</button>
+          <button type="button" data-m="draw" role="radio">draw a shape</button>
+        </div>
+        <button type="button" class="btn small" id="shapeDone" hidden>finish shape</button>
+      </div>
+      <p class="muted small" id="shapeHint" hidden>Click the map to add corners, then press finish. Any outline works: a street, a river bank, a whole island.</p>
+      <div class="size-row">
+        <label for="size" class="lab">map size</label>
+        <output id="sizeLbl" class="big">400 m</output>
+      </div>
+      <input id="size" type="range" min="100" max="2048" step="20" value="400" aria-describedby="sizeScale">
+      <div class="scale" id="sizeScale"><span>100 m</span><span class="mark" id="hitMark">popular maps 250-640 m</span><span id="maxLbl" title="Our own cap; the engine limit is not measured yet">tool limit 2048 m</span></div>
+      <div class="lab">scale</div>
+      <div class="seg" id="scaleSeg" role="radiogroup" aria-label="Scale">
+        <button type="button" data-s="1" role="radio" class="on">1:1</button>
+        <button type="button" data-s="2" role="radio">1:2</button>
+        <button type="button" data-s="4" role="radio">1:4</button>
+        <button type="button" data-s="8" role="radio">1:8</button>
+        <button type="button" data-s="16" role="radio">1:16</button>
+        <button type="button" data-s="32" role="radio">1:32</button>
+      </div>
+      <div class="realcover" id="realCover"></div>
+      <div id="vexagRow" hidden>
+        <div class="size-row"><label for="vexag" class="lab">height exaggeration</label><output id="vexagLbl" class="small">1.0x</output></div>
+        <input id="vexag" type="range" min="1" max="3" step="0.25" value="1">
+      </div>
+      <div class="lab">how full the streets are</div>
+      <div class="seg" id="rich" role="radiogroup" aria-label="How full the streets are">
+        <button type="button" data-r="light" role="radio">light</button>
+        <button type="button" data-r="normal" role="radio" class="on">normal</button>
+        <button type="button" data-r="rich" role="radio">rich</button>
+      </div>
+      <p class="muted small" id="richNote"></p>
+      <div class="lab">built for</div>
+      <div class="seg" id="target" role="radiogroup" aria-label="Target PC">
+        <button type="button" data-t="lite" role="radio">lite</button>
+        <button type="button" data-t="mid" role="radio" class="on">mid-range</button>
+        <button type="button" data-t="high" role="radio">high-end</button>
+      </div>
+
+      <div class="fig"><span>fig. 1</span> what this size gets</div>
+      <ol class="ladder" id="ladder"></ol>
+      <div class="meters">
+        <div class="meter-row"><span class="lab">detail</span><div class="bar"><div class="bar-fill" id="detailBar"></div></div><b id="detailPct">-</b></div>
+        <div class="meter-row"><span class="lab">pc load</span><div class="bar"><div class="bar-fill load" id="loadBar"></div></div><b id="loadPct">-</b></div>
+      </div>
+      <p class="note" id="planNote"></p>
+      <details id="ringEdit"><summary>set the rings myself</summary>
+        <div id="ringSliders"></div>
+        <button type="button" class="btn small" id="autoRings">fit to the pc again</button>
+      </details>
+    </section>
+
+    <section class="panel" id="checkCard">
+      <h2><span class="ix">(02)</span> check the data</h2>
+      <p class="muted small">Downloads buildings, streets, heights and terrain for the square, then plans the rings from the real buildings.</p>
+      <button class="btn" id="checkBtn" disabled>check this area</button>
+      <div id="checkOut"></div>
+    </section>
+
+    <section class="panel" id="setCard">
+      <h2><span class="ix">(03)</span> settings</h2>
+      <div class="grid2">
+        <label class="field">name <input id="mapName" value="" placeholder="from the place" maxlength="30"></label>
+        <label class="field">workshop title <input id="title" value="" placeholder="from the place" maxlength="60"></label>
+        <label class="field">author <input id="author" placeholder="your name on the Workshop" maxlength="40"></label>
+        <label class="field">weather <select id="weather"><option value="rain">rain</option><option value="overcast">overcast</option><option value="sunny" selected>sunny</option><option value="sunset">sunset</option><option value="night">night (lit windows)</option><option value="fog">fog</option></select></label>
+        <label class="field">season <select id="season"><option value="summer">summer</option><option value="autumn">autumn</option><option value="winter">winter (snow)</option></select></label>
+        <label class="field">parked cars <input id="cars" type="number" value="140" min="0" max="400"></label>
+        <label class="field">height cap, m (0 = real) <input id="height_cap" type="number" value="0" min="0" max="400"></label>
+        <label class="field">variation seed <input id="seed" type="number" value="7"></label>
+      </div>
+      <div class="size-row"><label for="war" class="lab">war-torn</label><output id="warLbl" class="small">none</output></div>
+      <input id="war" type="range" min="0" max="100" step="5" value="0" aria-describedby="warHint">
+      <p class="muted small" id="warHint">holes, collapsed tops, blown-out windows, rubble, scorch marks, ash haze</p>
+      <div class="checks">
+        <label class="field">hills <select id="hills"><option value="gentle">gentle (drivable)</option><option value="real">real slopes (steps)</option><option value="flat">flat</option></select></label>
+        <label class="check"><input type="checkbox" id="water" checked> water</label>
+        <label class="check"><input type="checkbox" id="real_materials" checked> real materials</label>
+        <label class="check"><input type="checkbox" id="business_interiors" checked> shop and cafe interiors</label>
+        <label class="check"><input type="checkbox" id="lamps" checked> street lamps</label>
+        <label class="check"><input type="checkbox" id="trees" checked> trees</label>
+        <label class="check"><input type="checkbox" id="props" checked> bins, hydrants</label>
+        <label class="check"><input type="checkbox" id="markings" checked> lane markings</label>
+        <label class="check"><input type="checkbox" id="crosswalks" checked> crosswalks</label>
+        <label class="check"><input type="checkbox" id="street_life" checked> shop signs, stalls, balconies, street names</label>
+        <label class="check"><input type="checkbox" id="gardens" checked> gardens and fences</label>
+        <label class="check"><input type="checkbox" id="roadworks" checked> roadworks</label>
+        <label class="check"><input type="checkbox" id="sounds" checked> sounds of the place</label>
+        <label class="check"><input type="checkbox" id="backdrop" checked> the town behind the border</label>
+        <label class="check"><input type="checkbox" id="skyline" checked> hills and mountains on the horizon</label>
+        <label class="check"><input type="checkbox" id="railway" checked> trams, trains, platforms and wires</label>
+      </div>
+      <details id="custom"><summary>full-interior detail</summary>
+        <div class="grid2">
+          <label class="field">furnished floors <input id="interior_floors" type="number" value="4" min="0" max="40"></label>
+          <label class="field">lightly furnished up to floor <input id="interior_sparse" type="number" value="8" min="0" max="60"></label>
+          <label class="field">wall thickness (10 cm voxels) <input id="wall_vox" type="number" value="2" min="1" max="5"></label>
+          <label class="field">towers: a floor slab every <input id="tower_slab_every" type="number" value="4" min="1" max="8"></label>
+          <label class="field">furniture cap <input id="furniture_total" type="number" value="40000" min="0" max="200000"></label>
+          <label class="field">light cap <input id="lights_total" type="number" value="1500" min="0" max="10000"></label>
+        </div>
+      </details>
+      <button class="btn primary wide" id="buildBtn" disabled>build the map</button>
+      <div class="fig"><span>series</span> build several maps in one go</div>
+      <div class="row">
+        <label class="field" style="flex:1;margin:0">series name <input id="seriesName" value="" placeholder="my series" maxlength="24"></label>
+        <button class="btn small" id="seriesAdd" type="button" disabled>add this map</button>
+      </div>
+      <ol class="series" id="seriesList"></ol>
+      <button class="btn wide" id="seriesBuild" type="button" disabled>build the series</button>
+    </section>
+
+    <section class="panel" id="buildsCard">
+      <h2><span class="ix">(04)</span> builds<span id="pcTestHead" hidden> and pc tests</span></h2>
+      <div id="builds"></div>
+    </section>
+  </aside>
+</main>
+<script src="/static/vendor/leaflet/leaflet.js"></script>
+<script src="/static/js/app.js?v={{ version }}"></script>
+</body>
+</html>
