@@ -9,6 +9,10 @@
 3. Double-click **Start.bat**, search for a place and press **make this map for me**. It takes two to ten minutes.
 4. Start Teardown, open **Mod Manager**, then **Local files**, and play your map.
 
+**See it done** (sound on):
+
+[![Watch: a real town becomes a Teardown map](pictures/howto-video.jpg)](https://youtube.com/shorts/bvuYqeb-8Pw)
+
 You need Windows 10 or 11, Teardown on Steam (started at least once) and internet. A small, built-up place of 200 to 400 m is the best first try.
 
 Version 0.1.0, **early access**. Free, by Meta. It works, but it is a first version: please read [what doesn't work yet](#what-doesnt-work-yet).
