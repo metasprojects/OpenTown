@@ -23,7 +23,11 @@ def free_port():
 
 
 def serve(port):
-    from app.server import app
+    from app.server import app, repair_towns
+    try:
+        repair_towns()
+    except Exception as e:  # noqa: BLE001 - an old town must never keep the tool from opening
+        print("repair:", e, file=sys.stderr)
     app.run(host="127.0.0.1", port=port, debug=False, use_reloader=False, threaded=True)
 
 

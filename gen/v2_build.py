@@ -29,6 +29,7 @@ import mood
 import pattern
 import region
 import sources
+import spawnmenu
 import street
 import trades
 import v2_ground  # noqa: E402
@@ -1468,6 +1469,7 @@ def main(cfg_path):
         env = env.replace('fogParams="90 700 0.6 2"', 'fogParams="90 900 0.35 2"')
     L = [f'<scene version="2.2.0" shadowVolume="{sv[0]:.0f} {sv[1]:.0f} {sv[2]:.0f}">', "\t" + env]
     L.append(f'\t<spawnpoint pos="{spawn[0].x:.1f} {gy_at(spawn[0], 1.0):.1f} {spawn[0].y:.1f}" rot="0 {spawn_yaw:.0f} 0"/>')
+    L.append(spawnmenu.LINE)
     L.append('\t<script file="MOD/script/info.lua"/>')
     L.append('\t<script file="MOD/script/net.lua"/>')
     L.append('\t<script file="MOD/script/homes.lua"/>')

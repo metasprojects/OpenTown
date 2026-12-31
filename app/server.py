@@ -189,6 +189,15 @@ def _mods_dir():
     return None
 
 
+REPAIRED = []                             # towns that got the spawn menu at this start
+
+
+def repair_towns():
+    """Towns made with 0.1.0 lack the game's spawn menu: put it in, in the player's mods folder and in this tool's own copies."""
+    import spawnmenu
+    REPAIRED[:] = dict.fromkeys(spawnmenu.repair([_mods_dir(), paths.BASE / "exports", *paths.BUILDS.glob("*")]))
+
+
 @app.route("/api/setup")
 def setup_status():
     import kit_scan
@@ -197,7 +206,7 @@ def setup_status():
     n = len([k for k in json.loads(cat.read_text(encoding="utf-8")) if k != "_files"]) if cat.exists() else 0
     found = kit_scan.find_builtin()
     md = _mods_dir()
-    return jsonify({"catalog": n, "teardown": str(found) if found else None, "mods_dir": str(md) if md else None,
+    return jsonify({"catalog": n, "teardown": str(found) if found else None, "mods_dir": str(md) if md else None, "repaired": REPAIRED,
                     "library": len(library.data()["items"]), "pc_test": paths.PC_TEST})
 
 

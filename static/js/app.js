@@ -424,6 +424,8 @@ async function checkSetup() {
   const s = await (await fetch("/api/setup")).json();
   S.mods = s.mods_dir; S.pcTest = s.pc_test; $("pcTestHead").hidden = !s.pc_test;
   $("setupCard").hidden = s.catalog > 0;
+  $("repaired").hidden = !(s.repaired || []).length;
+  $("repaired").textContent = `Fixed: the spawn menu now works in the towns you already made (${(s.repaired || []).join(", ")}).`;
   $("setupFound").textContent = s.teardown ? `found: ${s.teardown}` : "Teardown not found automatically";
 }
 $("setupScan").onclick = async () => {
