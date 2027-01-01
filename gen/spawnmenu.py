@@ -1,18 +1,24 @@
-"""The game's own sandbox script: the "Spawn" button in the pause menu, unlimited ammo, coming back after dying, the weather button. Every
-map of the game loads it; towns made with OpenTown 0.1.0 did not. LINE goes into every new town, repair() puts it into the ones already made."""
+"""The game's own two scripts that its maps load, and that every town needs:
+main.lua gives the player the tools (without it the tool bar has none of the game's tools, the hand is empty and some modded tools stay off);
+sandbox.lua is the "Spawn" button in the pause menu, unlimited ammo, coming back after dying, the weather button.
+Towns made with OpenTown 0.1.0 had neither, towns made with 0.1.1 to 0.1.3 had only the second. LINE goes into every new town, repair() puts
+what is missing into the ones already made."""
 import os
 import re
 from pathlib import Path
 
-LINE = '\t<script file="sandbox.lua"/>'
+MAIN, SANDBOX = '\t<script file="main.lua"/>', '\t<script file="sandbox.lua"/>'
+LINE = MAIN + "\n" + SANDBOX
+HAS = {MAIN: re.compile(rb'<script\b[^>]*\bfile="main\.lua"'), SANDBOX: re.compile(rb'<script\b[^>]*\bfile="sandbox\.lua"')}   # the game's, not a MOD/... one
 START = re.compile(rb"([ \t]*<spawnpoint\b[^>]*/>)(\r?\n)")          # the line goes right behind the first one
 
 
 def add(level):
-    """The level file (bytes) with the line in it, or None when there is nothing to do."""
-    if b"sandbox.lua" in level or b"MOD/script/net.lua" not in level:
+    """The level file (bytes) with the missing lines in it, or None when there is nothing to do."""
+    lack = [line.encode() for line, has in HAS.items() if not has.search(level)]
+    if not lack or b"MOD/script/net.lua" not in level:
         return None
-    new, n = START.subn(lambda m: m[1] + m[2] + LINE.encode() + m[2], level, count=1)
+    new, n = START.subn(lambda m: m[1] + m[2] + b"".join(line + m[2] for line in lack), level, count=1)
     return new if n else None
 
 
@@ -25,7 +31,7 @@ def ours(mod):
 
 
 def repair(folders):
-    """Puts the line into every town in these folders that lacks it. Nothing else in a town changes, other maps are not touched.
+    """Puts the lines into every town in these folders that lacks one. Nothing else in a town changes, other maps are not touched.
     Returns the names of the towns it changed."""
     done = []
     for folder in folders:

@@ -8,6 +8,8 @@ numpy==2.4.6
 scipy==1.17.1
 shapely==2.2.0
 duckdb==2.0.0
+# reads the map data on PCs where DuckDB's own web reader does not start
+fsspec==2026.9.0
 pillow==13.0.0
 # the CC0 prop converter (only needed to rebuild assets/library from the packs)
 trimesh==5.2.2

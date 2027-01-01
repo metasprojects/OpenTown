@@ -71,10 +71,12 @@ def connect(memory=None):
                                "temp_directory": os.path.join(CACHE, "tmp"),
                                "memory_limit": memory, "threads": 2})
     try:
-        duck_ext.load(c, CACHE)
+        own = duck_ext.load(c, CACHE)
     except duck_ext.NotReady as e:
         sys.exit(str(e))                       # one plain sentence, last in the output: the page shows that line
     os.makedirs(os.path.join(CACHE, "tmp"), exist_ok=True)
+    if not own:                                # read through Python: it has its own retries and needs no settings
+        return c
     c.execute("SET s3_region='us-west-2';")
     for k, v in (("http_retries", 8), ("http_retry_wait_ms", 3000), ("http_retry_backoff", 2)):
         try:                                   # flaky DNS / S3: retry inside DuckDB before failing a whole query

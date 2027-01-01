@@ -31,8 +31,8 @@ def main() -> int:
     else:
         import duck_ext
         try:
-            duck_ext.check(BASE / "data" / "cache" / "duckdb")
-            print("  map reader ok")
+            own = duck_ext.check(BASE / "data" / "cache" / "duckdb")
+            print("  map reader ok" if own else "  map reader ok (the second way: maps work the same)")
         except duck_ext.NotReady as e:
             todo.append(str(e))
     print("\n[2/3] Teardown's built-in parts")

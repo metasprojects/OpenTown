@@ -22,7 +22,53 @@ def free_port():
         return s.getsockname()[1]
 
 
+TROUBLE = []                                                # what stopped the local server, for the message below
+
+
+def _log():
+    """The local server's errors go to logs/server.log (pythonw has no console), and into the problem report."""
+    import logging
+    folder = Path(__file__).resolve().parent / "logs"
+    w = logging.getLogger("werkzeug")
+    w.setLevel(logging.ERROR)
+    if not w.handlers:
+        try:
+            folder.mkdir(exist_ok=True)
+            w.addHandler(logging.FileHandler(folder / "server.log", mode="w", encoding="utf-8"))
+        except OSError:
+            w.addHandler(logging.NullHandler())
+
+
+def _serve(port):
+    try:
+        serve(port)
+    except BaseException:  # noqa: BLE001 - also SystemExit: that is how the server says the port is taken
+        import traceback
+        TROUBLE.append(traceback.format_exc()[-900:])
+
+
+def answers(port, tries=60):
+    """True once the tool's own page really comes back. Never through a proxy: the page is on this computer."""
+    web = urllib.request.build_opener(urllib.request.ProxyHandler({}))
+    bad = len(TROUBLE)
+    why = ""
+    for _ in range(tries):
+        try:
+            with web.open(f"http://127.0.0.1:{port}/", timeout=5) as page:
+                if page.status == 200 and page.read():
+                    return True
+                why = "an empty page"
+        except Exception as e:  # noqa: BLE001 - not there yet, or an empty answer
+            why = f"{type(e).__name__}: {e}"
+        if len(TROUBLE) > bad:
+            return False
+        time.sleep(0.5)
+    TROUBLE.append(why)
+    return False
+
+
 def serve(port):
+    _log()
     from app.server import app, repair_towns
     try:
         repair_towns()
@@ -41,13 +87,15 @@ def main():
         print(f"http://127.0.0.1:{port}/", flush=True)
         serve(port)
         return
-    threading.Thread(target=serve, args=(port,), daemon=True).start()
-    for _ in range(60):
-        try:
-            urllib.request.urlopen(f"http://127.0.0.1:{port}/", timeout=1)
-            break
-        except OSError:
-            time.sleep(0.5)
+    threading.Thread(target=_serve, args=(port,), daemon=True).start()
+    if not answers(port):                                   # once more on another port, then say it plainly instead of showing an empty window
+        port = free_port()
+        threading.Thread(target=_serve, args=(port,), daemon=True).start()
+        if not answers(port, 20):
+            _alert(f"{product.NAME} started, but its own page does not answer on this computer (127.0.0.1)." + chr(10) * 2
+                   + "A VPN, antivirus or firewall can block that. Pause it, then open Start.bat again. If that does not help, send us the file "
+                   + "logs\\launcher-error.txt." + chr(10) * 2 + chr(10).join(TROUBLE[-2:]))
+            sys.exit(1)
     if not _has_webview2():                                 # an older Windows 10 without it: the normal browser shows the same page
         import webbrowser
         webbrowser.open(f"http://127.0.0.1:{port}/")

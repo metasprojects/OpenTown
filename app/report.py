@@ -51,7 +51,7 @@ def make(what=""):
              f"Teardown parts read: {'yes' if kit else 'no'}", f"When: {time.strftime('%Y-%m-%d %H:%M')}", "", "What happened:", what.strip()[:4000] or "(nothing written)"]
     with zipfile.ZipFile(f, "w", zipfile.ZIP_DEFLATED) as z:
         z.writestr("report.txt", clean("\n".join(lines)))
-        logs = [paths.LOGS / n for n in ("job.log", "job-before.log", "setup.log", "launcher-error.txt")]
+        logs = [paths.LOGS / n for n in ("job.log", "job-before.log", "setup.log", "server.log", "launcher-error.txt")]
         newest = sorted(paths.BUILDS.glob("tdmaps_*"), key=lambda p: p.stat().st_mtime, reverse=True)[:1]
         for d in newest:
             logs += [d / "config.json", d / "build.json"]

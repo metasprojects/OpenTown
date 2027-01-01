@@ -56,5 +56,5 @@ tool reads the sizes of those parts from your own copy.
 
 - Map page: Leaflet, BSD 2-Clause (licence in `static/vendor/leaflet`).
 - Setup.bat downloads these from python.org's and PyPI's servers, each under its own licence: Python (PSF), Flask and pywebview (BSD 3-Clause),
-  requests (Apache 2.0), NumPy, SciPy and Shapely (BSD 3-Clause), DuckDB (MIT), Pillow (MIT-CMU), trimesh (MIT).
+  requests (Apache 2.0), NumPy, SciPy, Shapely and fsspec (BSD 3-Clause), DuckDB (MIT), Pillow (MIT-CMU), trimesh (MIT).
 - Reading the map data: DuckDB's httpfs extension (MIT), shipped unchanged in `assets/duckdb`; it contains curl, zlib and OpenSSL (Apache 2.0). Their licences are beside it.

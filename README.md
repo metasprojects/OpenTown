@@ -1,33 +1,24 @@
-# OpenTown for Teardown
+<p align="center"><img src="pictures/banner.jpg" alt="OpenTown: Pick a real place on Earth. Play it in Teardown." width="100%"></p>
 
-**Pick a real place on Earth and play it in Teardown.** The streets, the houses with rooms inside, the hills and the water, and all of it breaks.
+# OpenTown
 
-## [⬇ Download OpenTown 0.1.3 for Windows](https://github.com/metasprojects/OpenTown/releases/download/v0.1.3/OpenTown-0.1.3.zip)
+**Pick a real place on Earth. Play it in Teardown.**<br>
+Free Windows app · early access · by Meta
+
+**[⬇ Download for Windows](https://github.com/metasprojects/OpenTown/releases/download/v0.1.4/OpenTown-0.1.4.zip)** · [Watch how](https://youtube.com/shorts/bvuYqeb-8Pw) · [Discord](https://discord.gg/zBEAxx6Sz5) · [Report a problem](https://github.com/metasprojects/OpenTown/issues)
+
+## Get started
 
 1. **Unpack** the zip into a folder of its own, for example `C:\Games\OpenTown`.
-2. Double-click **Setup.bat** once. It takes a few minutes.
-3. Double-click **Start.bat**, search for a place and press **make this map for me**. It takes two to ten minutes.
-4. Start Teardown, open **Mod Manager**, then **Local files**, and play your map.
+2. **Double-click `Setup.bat`** once. It takes a few minutes.
+3. **Double-click `Start.bat`**, search for a place and press **make this map for me**. It takes two to ten minutes.
+4. **Play:** start Teardown, open **Mod Manager**, then **Local files**, and pick your map.
 
-**See it done** (sound on):
-
-[![Watch: a real town becomes a Teardown map](pictures/howto-video.jpg)](https://youtube.com/shorts/bvuYqeb-8Pw)
-
-You need Windows 10 or 11, Teardown on Steam (started at least once) and internet. A small, built-up place of 200 to 400 m is the best first try.
-
-Version 0.1.3, **early access**. Free, by Meta. It works, but it is a first version: please read [what doesn't work yet](#what-doesnt-work-yet).
-
-**"httpfs" error when making a map:** some PCs could not download a part called DuckDB httpfs, and every map failed. That part now comes with OpenTown. Unpack this version into a new folder, run **Setup.bat**, then **Start.bat**.
-
-**Smaller graphics cards:** the tool now looks at your graphics card and starts on "lite" when it has 6 GB or less, because heavier towns may not load on it. You can still change it. The card's name stays on your PC.
-
-**Spawn menu:** towns made with 0.1.0 had no Spawn button in the pause menu, and ammo ran out. New towns have both. Already made some towns? Unpack this version, run **Setup.bat** and open **Start.bat** once: it repairs the towns in your Teardown mods folder by itself.
-
-![The street plan of Pioneer Square in Seattle turning into the same place in the game](pictures/opening.jpg)
+A small, built-up place of 200 to 400 m is the best first try.
 
 ## Maps made with it
 
-All pictures on this page are from the game; the street plan is the map data the game map was built from. The tool built every house, room and street in these maps by itself.
+Every house, room and street here was built by the tool. All pictures are from the game.
 
 | | |
 |:---:|:---:|
@@ -84,7 +75,7 @@ Press **export for workshop**. The folder that comes out has the credits, a prev
 Teardown's Mod Manager. Keep the credit for the map data in the description: the free data asks for it. Check the title and pictures for real brand
 names and logos before you publish.
 
-## Something went wrong?
+## Help
 
 - **Setup stops:** read the last lines, then run Setup.bat again. It carries on where it stopped.
 - **"Teardown not found":** paste the folder with `teardown.exe` in it into the setup card at the top of the tool.
@@ -93,10 +84,20 @@ names and logos before you publish.
 - **Anything else:** press **report a problem** at the top of the tool. It makes one file with the logs and settings. It never sends anything by itself.
   Send the file here: https://github.com/metasprojects/OpenTown/issues
 
-
 To remove the tool, delete its folder. Maps you put into Teardown stay in `Documents\Teardown\mods` until you delete them there.
+- **Your tools or modded tools missing, no Spawn button, an "httpfs" error, or a window that stays empty?** Those were problems in versions
+  before 0.1.4. Unpack the newest version into a new folder, run **Setup.bat**, then **Start.bat**. It also repairs towns you already made.
 
-## Data and licences
+## More by Meta
+
+- **[OpenPlane](https://github.com/metasprojects/OpenPlane)**: build your own planes for Nuclear Option
+- **[OpenSkies](https://github.com/metasprojects/OpenSkies)**: turn a real place into a Nuclear Option map
+- **[OpenSkies Maps](https://github.com/metasprojects/OpenSkies-Maps)**: six real places, ready to fly
+- **[Knox Mobile](https://github.com/metasprojects/KnoxMobile)**: working phones for Project Zomboid
+
+Questions, or something you made? Come say hi on [Discord](https://discord.gg/zBEAxx6Sz5).
+
+## Credits and licence
 
 Map data (c) OpenStreetMap contributors (ODbL), Overture Maps Foundation, USGS and others: see [CREDITS.md](CREDITS.md).
 Props by Kenney and Quaternius (CC0). The tool's own code: MIT licence, see LICENSE.txt.

@@ -432,7 +432,7 @@ async function checkSetup() {
   S.mods = s.mods_dir; S.pcTest = s.pc_test; $("pcTestHead").hidden = !s.pc_test;
   $("setupCard").hidden = s.catalog > 0;
   $("repaired").hidden = !(s.repaired || []).length;
-  $("repaired").textContent = `Fixed: the spawn menu now works in the towns you already made (${(s.repaired || []).join(", ")}).`;
+  $("repaired").textContent = `Fixed: your tools, modded ones too, and the spawn menu now work in the towns you already made (${(s.repaired || []).join(", ")}).`;
   $("setupFound").textContent = s.teardown ? `found: ${s.teardown}` : "Teardown not found automatically";
 }
 $("setupScan").onclick = async () => {
