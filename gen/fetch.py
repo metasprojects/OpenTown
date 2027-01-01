@@ -23,13 +23,12 @@ def main(lat, lon, half, out):
     w, e, s, n = lon - dlon, lon + dlon, lat - dlat, lat + dlat
     where = f"bbox.xmin < {e} AND bbox.xmax > {w} AND bbox.ymin < {n} AND bbox.ymax > {s}"
     c = overture.connect("1500MB")
-    c.execute("SET geometry_always_xy = true")
     q = {
         "buildings": f"SELECT id, names.primary AS name, height, num_floors, roof_shape, class, subtype, facade_material, "
-                     f"roof_material, [x.dataset for x in sources] AS made_by, ST_AsGeoJSON(geometry) AS g FROM {overture.src('buildings')} WHERE {where}",
-        "roads": f"SELECT id, class, subtype, names.primary AS name, [x.dataset for x in sources] AS made_by, ST_AsGeoJSON(geometry) AS g FROM {overture.src('roads')} "
+                     f"roof_material, [x.dataset for x in sources] AS made_by, {overture.GEOM} FROM {overture.src('buildings')} WHERE {where}",
+        "roads": f"SELECT id, class, subtype, names.primary AS name, [x.dataset for x in sources] AS made_by, {overture.GEOM} FROM {overture.src('roads')} "
                  f"WHERE {where} AND subtype = 'road'",
-        "land_use": f"SELECT id, class, subtype, [x.dataset for x in sources] AS made_by, ST_AsGeoJSON(geometry) AS g FROM {overture.src('land_use')} WHERE {where}",
+        "land_use": f"SELECT id, class, subtype, [x.dataset for x in sources] AS made_by, {overture.GEOM} FROM {overture.src('land_use')} WHERE {where}",
     }
     meta = {"lat": lat, "lon": lon, "half": half, "release": overture.RELEASE}
     for k, sql in q.items():
@@ -39,14 +38,15 @@ def main(lat, lon, half, out):
                 break
             except Exception as ex:  # noqa: BLE001
                 if attempt == 3:
-                    raise
+                    print(f"{k}: {ex}", flush=True)
+                    sys.exit(overture.duck_ext.NO_DATA)
                 print(f"{k}: retry {attempt + 1} after {ex.__class__.__name__}", flush=True)
                 time.sleep(20 * (attempt + 1))
         cols = [d[0] for d in c.description]
         feats, who = [], set()
         for r in rows:
             d = dict(zip(cols, r))
-            d["g"] = json.loads(d["g"])
+            d["g"] = overture.geojson(d["g"])
             who |= set(d.pop("made_by") or [])
             feats.append(d)
         (out / f"{k}.json").write_text(json.dumps(feats, default=str), encoding="utf-8")

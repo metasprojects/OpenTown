@@ -181,21 +181,20 @@ def main(lat, lon, half, out, ring=0):
     # Overture: building parts, water, infrastructure, what kind of business is where (+ the wider ring of buildings)
     import overture
     c = overture.connect("1500MB")
-    c.execute("SET geometry_always_xy = true")
     where = f"bbox.xmin < {e} AND bbox.xmax > {w} AND bbox.ymin < {n} AND bbox.ymax > {s}"
     base = overture.BASE
     jobs = {
         "parts": f"SELECT id, building_id, height, min_height, num_floors, min_floor, roof_shape, roof_height, facade_material, "
-                 f"facade_color, roof_color, roof_material, [x.dataset for x in sources] AS made_by, ST_AsGeoJSON(geometry) AS g FROM read_parquet('{base}/theme=buildings/type=building_part/*', hive_partitioning=0) WHERE {where}",
-        "water": f"SELECT id, class, subtype, [x.dataset for x in sources] AS made_by, ST_AsGeoJSON(geometry) AS g FROM {overture.src('water')} WHERE {where}",
-        "infra": f"SELECT id, class, subtype, [x.dataset for x in sources] AS made_by, ST_AsGeoJSON(geometry) AS g FROM {overture.src('infrastructure')} WHERE {where}",
+                 f"facade_color, roof_color, roof_material, [x.dataset for x in sources] AS made_by, {overture.GEOM} FROM read_parquet('{base}/theme=buildings/type=building_part/*', hive_partitioning=0) WHERE {where}",
+        "water": f"SELECT id, class, subtype, [x.dataset for x in sources] AS made_by, {overture.GEOM} FROM {overture.src('water')} WHERE {where}",
+        "infra": f"SELECT id, class, subtype, [x.dataset for x in sources] AS made_by, {overture.GEOM} FROM {overture.src('infrastructure')} WHERE {where}",
         # the kind of business only (it decides the ground-floor room). Names, phones and addresses are never asked for
-        "places": f"SELECT basic_category AS kind, confidence AS conf, operating_status AS status, [x.dataset for x in sources] AS made_by, ST_AsGeoJSON(geometry) AS g "
+        "places": f"SELECT basic_category AS kind, confidence AS conf, operating_status AS status, [x.dataset for x in sources] AS made_by, {overture.GEOM} "
                   f"FROM {overture.src('places')} WHERE {where}",
     }
     if ring:
         s2, w2, n2, e2 = bbox(lat, lon, ring)
-        jobs["ring"] = (f"SELECT height, num_floors, [x.dataset for x in sources] AS made_by, ST_AsGeoJSON(geometry) AS g FROM {overture.src('buildings')} "
+        jobs["ring"] = (f"SELECT height, num_floors, [x.dataset for x in sources] AS made_by, {overture.GEOM} FROM {overture.src('buildings')} "
                         f"WHERE bbox.xmin < {e2} AND bbox.xmax > {w2} AND bbox.ymin < {n2} AND bbox.ymax > {s2}")
     for k, sql in jobs.items():
         if (out / f"{k}.json").exists():
@@ -217,7 +216,7 @@ def main(lat, lon, half, out, ring=0):
         feats, who = [], set()
         for row in rows:
             d = dict(zip(cols, row))
-            d["g"] = json.loads(d["g"])
+            d["g"] = overture.geojson(d["g"])
             who |= set(d.pop("made_by") or [])
             feats.append(d)
         (out / f"{k}.json").write_text(json.dumps(feats, default=str), encoding="utf-8")

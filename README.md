@@ -2,7 +2,7 @@
 
 **Pick a real place on Earth and play it in Teardown.** The streets, the houses with rooms inside, the hills and the water, and all of it breaks.
 
-## [⬇ Download OpenTown 0.1.2 for Windows](https://github.com/metasprojects/OpenTown/releases/download/v0.1.2/OpenTown-0.1.2.zip)
+## [⬇ Download OpenTown 0.1.3 for Windows](https://github.com/metasprojects/OpenTown/releases/download/v0.1.3/OpenTown-0.1.3.zip)
 
 1. **Unpack** the zip into a folder of its own, for example `C:\Games\OpenTown`.
 2. Double-click **Setup.bat** once. It takes a few minutes.
@@ -15,7 +15,9 @@
 
 You need Windows 10 or 11, Teardown on Steam (started at least once) and internet. A small, built-up place of 200 to 400 m is the best first try.
 
-Version 0.1.2, **early access**. Free, by Meta. It works, but it is a first version: please read [what doesn't work yet](#what-doesnt-work-yet).
+Version 0.1.3, **early access**. Free, by Meta. It works, but it is a first version: please read [what doesn't work yet](#what-doesnt-work-yet).
+
+**"httpfs" error when making a map:** some PCs could not download a part called DuckDB httpfs, and every map failed. That part now comes with OpenTown. Unpack this version into a new folder, run **Setup.bat**, then **Start.bat**.
 
 **Smaller graphics cards:** the tool now looks at your graphics card and starts on "lite" when it has 6 GB or less, because heavier towns may not load on it. You can still change it. The card's name stays on your PC.
 

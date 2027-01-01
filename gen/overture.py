@@ -19,6 +19,9 @@ from pathlib import Path
 
 import duckdb
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import duck_ext  # noqa: E402
+
 CACHE = os.environ.get("TDMAPS_DUCKDB_DIR", str(Path(__file__).resolve().parents[1] / "data" / "cache" / "duckdb"))
 PINNED = "2026-10-21.0"
 
@@ -28,15 +31,20 @@ def resolve_release():
     the newest one listed. Overture keeps only about three releases on S3, so a pin goes stale in months."""
     if os.environ.get("TDMAPS_OVERTURE_RELEASE"):
         return os.environ["TDMAPS_OVERTURE_RELEASE"]
-    try:
-        import re
-        import urllib.request
-        url = "https://overturemaps-us-west-2.s3.amazonaws.com/?list-type=2&prefix=release/&delimiter=/"
-        with urllib.request.urlopen(url, timeout=30) as r:
-            listed = sorted(set(re.findall(r"<Prefix>release/([^/<]+)/</Prefix>", r.read().decode())))
-    except Exception as e:                                   # offline or blocked: keep the pin
-        print(f"  could not list Overture releases ({e}); using {PINNED}")
-        return PINNED
+    import re
+    import requests
+    url = "https://overturemaps-us-west-2.s3.amazonaws.com/?list-type=2&prefix=release/&delimiter=/"
+    for k in range(3):
+        try:
+            r = requests.get(url, timeout=(10, 30))
+            r.raise_for_status()
+            listed = sorted(set(re.findall(r"<Prefix>release/([^/<]+)/</Prefix>", r.text)))
+            break
+        except Exception as e:  # noqa: BLE001
+            print(f"  could not list Overture releases, try {k + 1} of 3 ({e})", flush=True)
+            time.sleep(3)
+    else:                                                    # the same server holds the data: say so now, not after minutes of retries
+        sys.exit(duck_ext.NO_DATA)
     if PINNED in listed or not listed:
         return PINNED
     print(f"  Overture release {PINNED} is no longer online; using the newest, {listed[-1]}")
@@ -59,13 +67,14 @@ TYPES = {
 
 def connect(memory=None):
     memory = memory or os.environ.get("TDMAPS_DUCKDB_MEM", "900MB")
-    for d in ("ext", "tmp"):
-        os.makedirs(os.path.join(CACHE, d), exist_ok=True)
     c = duckdb.connect(config={"extension_directory": os.path.join(CACHE, "ext"),
                                "temp_directory": os.path.join(CACHE, "tmp"),
                                "memory_limit": memory, "threads": 2})
-    for ext in ("httpfs", "spatial"):
-        c.execute(f"INSTALL {ext}; LOAD {ext};")
+    try:
+        duck_ext.load(c, CACHE)
+    except duck_ext.NotReady as e:
+        sys.exit(str(e))                       # one plain sentence, last in the output: the page shows that line
+    os.makedirs(os.path.join(CACHE, "tmp"), exist_ok=True)
     c.execute("SET s3_region='us-west-2';")
     for k, v in (("http_retries", 8), ("http_retry_wait_ms", 3000), ("http_retry_backoff", 2)):
         try:                                   # flaky DNS / S3: retry inside DuckDB before failing a whole query
@@ -73,6 +82,14 @@ def connect(memory=None):
         except Exception:  # noqa: BLE001
             pass
     return c
+
+
+GEOM = "ST_AsWKB(geometry) AS g"                # built into DuckDB; geojson() turns it into what the files hold
+
+
+def geojson(wkb):
+    import shapely
+    return shapely.geometry.mapping(shapely.from_wkb(bytes(wkb)))
 
 
 def src(kind):

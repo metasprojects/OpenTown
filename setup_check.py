@@ -28,6 +28,13 @@ def main() -> int:
     except ImportError as e:
         print("  missing:", e)
         todo.append("Run Setup.bat again (a package did not install).")
+    else:
+        import duck_ext
+        try:
+            duck_ext.check(BASE / "data" / "cache" / "duckdb")
+            print("  map reader ok")
+        except duck_ext.NotReady as e:
+            todo.append(str(e))
     print("\n[2/3] Teardown's built-in parts")
     import kit_scan
     b = kit_scan.find_builtin(a.teardown)
