@@ -12,7 +12,7 @@ from pathlib import Path
 
 from flask import Flask, jsonify, render_template, request, send_file
 
-from . import jobs, paths, report
+from . import gpu, jobs, paths, report
 
 sys.path.insert(0, str(paths.GEN))
 import detail  # noqa: E402  (the generator's size-vs-detail planner)
@@ -262,7 +262,7 @@ def install():
 def limits():
     L = detail.LIMITS
     return jsonify({"max_side_m": 2 * L["max_half_m"], "tiers": detail.TIERS,
-                    "targets": {k: v["label"] for k, v in L["targets"].items()}})
+                    "targets": {k: v["label"] for k, v in L["targets"].items()}, "card": gpu.pick(gpu.cards())})
 
 
 @app.route("/api/plan", methods=["POST"])

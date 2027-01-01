@@ -119,6 +119,13 @@ function setRich(v) {
   for (const o of $("rich").querySelectorAll("button")) { const on = o.dataset.r === v; o.classList.toggle("on", on); o.setAttribute("aria-checked", on); }
   $("richNote").textContent = RICH_NOTE[v];
 }
+// a card with 6 GB or less: start on "lite", a heavier town may never finish loading on it. What the player picks stays
+function cardCheck(c) {
+  if (!c || !c.small) return;
+  if (!S.targetPicked) $("target").querySelector('[data-t="lite"]').click();
+  $("cardNote").textContent = `your graphics card (${c.name}) has ${c.gb} GB of its own memory, so the tool starts on "lite". Heavier towns may not load on it.`;
+  $("cardNote").hidden = false;
+}
 function sizeLabels() {
   const game = S.half * 2;
   $("sizeLbl").innerHTML = `${fmtM(game)} <small>in game</small>`;
@@ -128,7 +135,7 @@ function sizeLabels() {
 }
 $("size").addEventListener("input", (e) => { S.half = +e.target.value / 2; S.rings = null; sizeLabels(); replan(); });
 seg("scaleSeg", "s", (v) => { S.scale = +v; S.rings = null; sizeLabels(); fitView(); replan(); });
-seg("target", "t", (v) => { S.target = v; S.rings = null; if (!S.richPicked) setRich(v === "lite" ? "light" : "normal"); replan(); });
+seg("target", "t", (v) => { S.targetPicked = true; S.target = v; S.rings = null; if (!S.richPicked) setRich(v === "lite" ? "light" : "normal"); replan(); });
 seg("rich", "r", (v) => { S.richPicked = true; setRich(v); });
 setRich("normal");
 $("vexag").addEventListener("input", (e) => { S.vexag = +e.target.value; $("vexagLbl").textContent = `${S.vexag.toFixed(2).replace(/0$/, "")}x`; replan(); });
@@ -452,6 +459,6 @@ $("reportMake").onclick = async () => {
   S.limits = await (await fetch("/api/limits")).json();
   for (const t of S.limits.tiers) S.tiers[t.id] = t;
   $("size").max = S.limits.max_side_m; $("maxLbl").textContent = `tool limit ${fmtM(S.limits.max_side_m)}`;
-  sizeLabels(); renderPlan(null); loadBuilds();
+  cardCheck(S.limits.card); sizeLabels(); renderPlan(null); loadBuilds();
   setInterval(loadBuilds, 60000);
 })();
